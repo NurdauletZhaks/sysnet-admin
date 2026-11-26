@@ -1,0 +1,15 @@
+# 11-апта: parent/child pipe | 2026-11-26 19:37:03 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:03 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py ipc pipe date whoami uptime "rm -rf /"
+Parent PID=871  Child PID=872  (pipe ×2)
+  parent → child: 'date'
+  child  → parent [OK, 5.23 ms]: Thu Nov 26 19:37:03 +05 2026
+  parent → child: 'whoami'
+  child  → parent [OK, 1.86 ms]: root
+  parent → child: 'uptime'
+  child  → parent [OK, 2.15 ms]: 19:37:03 up 15 min,  0 user,  load average: 0.13, 0.06, 0.01
+  parent → child: 'rm -rf /'
+  child  → parent [БАС ТАРТЫЛДЫ, 0.18 ms]: рұқсат етілмеген команда: rm
+Child аяқталды, exit code=0
+root@vm:~/sysnet-admin# █

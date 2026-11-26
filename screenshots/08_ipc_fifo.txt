@@ -1,0 +1,15 @@
+# 11-апта: екі жеке процесс FIFO арқылы | 2026-11-26 19:37:03 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:03 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py ipc fifo-demo hostname id "cat /etc/shadow"
+FIFO: /tmp/sysnet_fifo.req / /tmp/sysnet_fifo.resp
+Сервер процесі PID=877, клиент процесі PID=876
+  client → server: 'hostname'  ←  [OK] vm
+  client → server: 'id'  ←  [OK] uid=0(root) gid=0(root) groups=0(root)
+  client → server: 'cat /etc/shadow'  ←  [БАС ТАРТЫЛДЫ] рұқсат етілмеген команда: cat
+Сервер журналы:
+  [FIFO-сервер PID 877] күтуде: /tmp/sysnet_fifo.req
+  [FIFO-сервер] 'hostname' -> ok=True
+  [FIFO-сервер] 'id' -> ok=True
+  [FIFO-сервер] 'cat /etc/shadow' -> ok=False
+root@vm:~/sysnet-admin# █

@@ -1,0 +1,19 @@
+# 14-апта: журнал үзіндісі (logs/admin.log) | 2026-11-26 19:37:26 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:26 +05 2026
+root@vm:~/sysnet-admin# grep -E 'net.server.(accept|close|cmd)' logs/admin.log | grep -E 'TIMEOUT|RST|FAIL|DENIED|OK' | tail -n 14
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38482 cmd=USERS arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38498 cmd=FILES arg=/etc
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38502 cmd=QUIT arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38482 cmd=PING arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:38502 reason=QUIT cmds=41 dur=0.6s
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38498 cmd=USERS arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38482 cmd=STATUS arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38498 cmd=QUIT arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:38498 reason=QUIT cmds=41 dur=0.6s
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38482 cmd=FILES arg=/etc
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38482 cmd=USERS arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38482 cmd=QUIT arg=None
+2026-11-26 19:37:24 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:38482 reason=QUIT cmds=41 dur=0.6s
+2026-11-26 19:37:25 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:38478 reason=timeout cmds=0 dur=2.1s
+root@vm:~/sysnet-admin# █

@@ -6150,3 +6150,103 @@
 2026-11-26 19:38:47 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:48200 active=1
 2026-11-26 19:38:48 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:48200 reason=timeout cmds=0 dur=1.0s
 2026-11-26 19:38:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 0, 'commands': 0, 'timeouts': 1, 'resets': 1, 'peak': 1}
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='hostname'
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='hostname'
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='id'
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='id'
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='whoami' child=1571
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='date' child=1571
+2026-11-26 19:44:45 | INFO    | user=root | action=ipc.pipe | result=DENIED | cmd='reboot' child=1571
+2026-11-26 19:44:46 | WARNING | user=root | action=monitor.threshold | result=WARN | cpu_percent=95 > 80
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:54473 backend=EpollSelector
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:34942 active=1
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:34944 active=2
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:54473 attempt=1
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:34942 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:34944 cmd=STATUS auth жоқ
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.request | result=ERR | cmd=STATUS
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:34944 cmd=AUTH токен қате
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.request | result=ERR | cmd=AUTH wrong
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:34944 cmd=AUTH arg=test-token-123
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=AUTH test-token-123
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:34944 cmd=STATUS arg=None
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:34944 reason=client disconnected (FIN) cmds=4 dur=0.0s
+2026-11-26 19:44:46 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 4, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:46355 attempt=1 [Errno 111] Connection refused
+2026-11-26 19:44:46 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:46355 attempt=2 [Errno 111] Connection refused
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:38129 backend=EpollSelector
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:37488 active=1
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:38129 attempt=1
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:37488 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:37496 active=1
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37496 cmd=PING arg=None
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37496 cmd=STATUS arg=None
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37496 cmd=FILES arg=/etc
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37496 cmd=USERS arg=None
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37496 cmd=NET arg=None
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=OK | cmd=NET
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:37496 cmd=BLABLA белгісіз
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=ERR | cmd=BLABLA
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:37496 cmd=FILES каталог емес немесе жоқ: /no/such
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /no/such
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37496 cmd=QUIT arg=None
+2026-11-26 19:44:47 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:37496 reason=QUIT cmds=8 dur=0.0s
+2026-11-26 19:44:47 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 8, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:46207 backend=EpollSelector
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:60022 active=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:60022 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:46207 attempt=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:60030 active=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:60030 cmd=FILES /etc рұқсат етілген түбірден (/tmp/tmpvqw2wnwu) тыс
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /etc
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:60030 cmd=FILES arg=/tmp/tmpvqw2wnwu
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /tmp/tmpvqw2wnwu
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:60030 reason=client disconnected (FIN) cmds=2 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:60029 backend=EpollSelector
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52062 active=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60029 attempt=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52074 active=2
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52062 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:52074 cmd=PING arg=None
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60029 attempt=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52082 active=2
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:52082 cmd=PING arg=None
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=FAIL | client=127.0.0.1:52092 шектен асты
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52074 reason=server shutdown cmds=1 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52082 reason=server shutdown cmds=1 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 1, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:44171 backend=SelectSelector
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:44171 attempt=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:56164 active=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:56166 active=2
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:56164 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:56166 cmd=PING arg=None
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:56166 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:36993 backend=PollSelector
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:36993 attempt=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:39246 active=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:39258 active=2
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:39246 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:39258 cmd=PING arg=None
+2026-11-26 19:44:48 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:39258 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:34507 backend=EpollSelector
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:54758 active=1
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:54766 active=2
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:54758 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:54782 active=2
+2026-11-26 19:44:48 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:54766 reason=connection reset (RST) cmds=0 dur=0.0s
+2026-11-26 19:44:49 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:54782 reason=timeout cmds=0 dur=1.0s
+2026-11-26 19:44:50 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 0, 'commands': 0, 'timeouts': 1, 'resets': 1, 'peak': 2}

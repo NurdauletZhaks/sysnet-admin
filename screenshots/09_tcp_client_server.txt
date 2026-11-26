@@ -1,0 +1,34 @@
+# 12-апта: TCP сервер мен клиент | 2026-11-26 19:37:12 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:12 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py net server --port 5050 --duration 8 > /tmp/srv.log 2>&1 &
+root@vm:~/sysnet-admin# sleep 1.5
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py net client STATUS "FILES /etc/apt" USERS FOO QUIT
+> STATUS
+[OK] 2026-11-26 19:37:05 хост=vm
+  CPU 0.0% | RAM 408/8023 MB (5.1%) | Диск 28.6% | load [0.28, 0.09, 0.02]
+  Процестер: 68 | сервер: EpollSelector, клиенттер=1, барлығы қабылданды=1, пик=1
+> FILES /etc/apt
+[OK] /etc/apt (7 жазба)
+  drwxr-xr-x 0755  root     root         4096 1980-01-02 05:00:00 apt.conf.d
+  drwxr-xr-x 0755  root     root         4096 2026-11-20 03:49:01 auth.conf.d
+  drwxr-xr-x 0755  root     root         4096 1980-01-02 05:00:00 keyrings
+  drwxr-xr-x 0755  root     root         4096 2026-11-02 17:55:21 preferences.d
+  -rw-r--r-- 0644  root     root          270 1980-01-02 05:00:00 sources.list
+  drwxr-xr-x 0755  root     root         4096 2026-11-20 03:49:12 sources.list.d
+  drwxr-xr-x 0755  root     root         4096 2026-11-19 23:58:01 trusted.gpg.d
+> USERS
+[OK] барлығы 57 пайдаланушы; кіре алатындары: root, sync, claude, ubuntu, postgres
+  root         uid=0      home=/root            shell=/bin/bash
+  sync         uid=4      home=/bin             shell=/bin/sync
+  claude       uid=999    home=/home/claude     shell=/bin/bash
+  ubuntu       uid=1000   home=/home/ubuntu     shell=/bin/bash
+  postgres     uid=102    home=/var/lib/postgresql shell=/bin/bash
+> FOO
+[ERR] FOO: белгісіз команда; HELP қараңыз
+> QUIT
+[OK] QUIT: "BYE"
+root@vm:~/sysnet-admin# sleep 7; cat /tmp/srv.log
+[SERVER] 127.0.0.1:5050 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=30s; auth=жоқ
+[SERVER] тоқтатылды. Статистика: {'accepted': 1, 'rejected': 0, 'commands': 5, 'timeouts': 0, 'resets': 0, 'peak': 1}
+root@vm:~/sysnet-admin# █

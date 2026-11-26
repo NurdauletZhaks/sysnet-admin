@@ -1,0 +1,37 @@
+# 15-апта: қауіпсіздік аудиті | 2026-11-26 19:37:26 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:26 +05 2026
+root@vm:~/sysnet-admin# mkdir -p /tmp/audit_demo && touch /tmp/audit_demo/bad.sh /tmp/audit_demo/tool && chmod 777 /tmp/audit_demo/bad.sh && chmod 4755 /tmp/audit_demo/tool && mkdir -p /tmp/audit_demo/open && chmod 777 /tmp/audit_demo/open
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py security audit --paths /etc /tmp/audit_demo
+Пайдаланушылар: 57, жүйеге кіре алатындары: 5
+  root         uid=0      shell=/bin/bash
+  sync         uid=4      shell=/bin/sync
+  claude       uid=999    shell=/bin/bash
+  ubuntu       uid=1000   shell=/bin/bash
+  postgres     uid=102    shell=/bin/bash
+Әкімшілік топтар: {'root': ['root'], 'sudo': ['ubuntu']}
+/etc/shadow қол жеткізу: OK
+
+Маңызды файлдар:
+  /etc/passwd             644 (шегі 644) OK
+  /etc/group              644 (шегі 644) OK
+  /etc/shadow             640 (шегі 640) OK
+  /etc/gshadow            640 (шегі 640) OK
+  /etc/sudoers            440 (шегі 440) OK
+
+Сканерленді: 1357 объект, рұқсатсыз: 0; ['/etc', '/tmp/audit_demo']
+Санаттар: {'world_writable': 1, 'ww_dir_no_sticky': 1, 'suid': 1, 'sgid': 0, 'mode_777': 1, 'orphan': 0}
+
+Табылғандар (6):
+  [HIGH  ] барлығына жазуға ашық файл: /tmp/audit_demo/bad.sh
+  [HIGH  ] sticky bit-сіз world-writable каталог: /tmp/audit_demo/open
+  [HIGH  ] 777 құқықты файл: /tmp/audit_demo/bad.sh
+  [MEDIUM] 'ubuntu' пайдаланушысы әкімшілік 'sudo' тобында
+  [MEDIUM] sudoers: құпиясөзсіз sudo — claude ALL=(ALL) NOPASSWD: ALL
+  [MEDIUM] SUID файл: /tmp/audit_demo/tool
+
+Есеп сақталды: /home/claude/sysnet-admin/reports/security_audit.json
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py security perm rwxr-x--- && python3 src/sysnet_admin.py security perm 4755
+rwxr-x--- -> 750
+4755 -> rwsr-xr-x
+root@vm:~/sysnet-admin# █

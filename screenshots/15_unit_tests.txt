@@ -1,0 +1,38 @@
+# Барлық модульдік тесттер | 2026-11-26 19:37:41 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:41 +05 2026
+root@vm:~/sysnet-admin# python3 -m unittest discover -s tests 2>&1 | grep -v SERVER | tail -n 4
+----------------------------------------------------------------------
+Ran 28 tests in 4.968s
+
+OK
+root@vm:~/sysnet-admin# python3 -m unittest discover -s tests -v 2>&1 | grep -E ' \.\.\. ' | sed 's/(test_sysnet\.//; s/)//' | head -n 28
+test_broken_config_falls_back TestConfig.test_broken_config_falls_back ... [WARN] Конфигурация оқылмады (Expecting property name enclosed in double quotes: line 1 column 3 (char 2)); әдепкі мәндер қолданылады
+test_partial_override TestConfig.test_partial_override ... ok
+test_human_size TestFileSystem.test_human_size ... ok
+test_missing_path TestFileSystem.test_missing_path ... ok
+test_report_formats TestFileSystem.test_report_formats ... ok
+test_types_and_perms TestFileSystem.test_types_and_perms ... ok
+test_fifo_no_server TestIPC.test_fifo_no_server ... ok
+test_fifo_two_processes TestIPC.test_fifo_two_processes ... ok
+test_pipe_demo TestIPC.test_pipe_demo ... ok
+test_whitelist TestIPC.test_whitelist ... ok
+test_race_condition TestMonitor.test_race_condition ... ok
+test_readings_in_range TestMonitor.test_readings_in_range ... ok
+test_threads_with_lock TestMonitor.test_threads_with_lock ... ok
+test_threshold_alert TestMonitor.test_threshold_alert ... ok
+test_listen_port_detected TestNetDiag.test_listen_port_detected ... ok
+test_loopback TestNetDiag.test_loopback ... ok
+test_parse TestProtocol.test_parse ... ok
+test_response TestProtocol.test_response ... ok
+test_dangerous_perms_detected TestSecurity.test_dangerous_perms_detected ... ok
+test_perm_conversion TestSecurity.test_perm_conversion ... ok
+test_users_audit TestSecurity.test_users_audit ... ok
+test_auth TestServer.test_auth ... [SERVER] 127.0.0.1:58343 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=30s; auth=иә
+test_client_server_down TestServer.test_client_server_down ... ok
+test_commands TestServer.test_commands ... [SERVER] 127.0.0.1:45653 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=5s; auth=жоқ
+test_files_outside_root_denied TestServer.test_files_outside_root_denied ... [SERVER] 127.0.0.1:39531 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=30s; auth=жоқ
+test_max_clients TestServer.test_max_clients ... [SERVER] 127.0.0.1:45433 тыңдалуда; backend=EpollSelector; max_clients=2; timeout=30s; auth=жоқ
+test_select_and_poll_backends TestServer.test_select_and_poll_backends ... [SERVER] 127.0.0.1:35551 тыңдалуда; backend=SelectSelector; max_clients=16; timeout=30s; auth=жоқ
+test_timeout_and_disconnect TestServer.test_timeout_and_disconnect ... [SERVER] 127.0.0.1:37653 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=1s; auth=жоқ
+root@vm:~/sysnet-admin# █

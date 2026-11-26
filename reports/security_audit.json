@@ -1,0 +1,128 @@
+{
+  "users_total": 57,
+  "login_users": [
+    {
+      "name": "root",
+      "uid": 0,
+      "gid": 0,
+      "home": "/root",
+      "shell": "/bin/bash",
+      "login": true
+    },
+    {
+      "name": "sync",
+      "uid": 4,
+      "gid": 65534,
+      "home": "/bin",
+      "shell": "/bin/sync",
+      "login": true
+    },
+    {
+      "name": "claude",
+      "uid": 999,
+      "gid": 30001,
+      "home": "/home/claude",
+      "shell": "/bin/bash",
+      "login": true
+    },
+    {
+      "name": "ubuntu",
+      "uid": 1000,
+      "gid": 1000,
+      "home": "/home/ubuntu",
+      "shell": "/bin/bash",
+      "login": true
+    },
+    {
+      "name": "postgres",
+      "uid": 102,
+      "gid": 104,
+      "home": "/var/lib/postgresql",
+      "shell": "/bin/bash",
+      "login": true
+    }
+  ],
+  "admin_groups": {
+    "root": [
+      "root"
+    ],
+    "sudo": [
+      "ubuntu"
+    ]
+  },
+  "shadow_access": "OK",
+  "critical_files": [
+    {
+      "path": "/etc/passwd",
+      "mode": "644",
+      "max": "644",
+      "ok": true
+    },
+    {
+      "path": "/etc/group",
+      "mode": "644",
+      "max": "644",
+      "ok": true
+    },
+    {
+      "path": "/etc/shadow",
+      "mode": "640",
+      "max": "640",
+      "ok": true
+    },
+    {
+      "path": "/etc/gshadow",
+      "mode": "640",
+      "max": "640",
+      "ok": true
+    },
+    {
+      "path": "/etc/sudoers",
+      "mode": "440",
+      "max": "440",
+      "ok": true
+    }
+  ],
+  "scan": {
+    "paths": [
+      "/etc",
+      "/tmp/audit_demo"
+    ],
+    "checked": 1357,
+    "denied": 0,
+    "counts": {
+      "world_writable": 1,
+      "ww_dir_no_sticky": 1,
+      "suid": 1,
+      "sgid": 0,
+      "mode_777": 1,
+      "orphan": 0
+    }
+  },
+  "findings": [
+    {
+      "severity": "MEDIUM",
+      "message": "'ubuntu' пайдаланушысы әкімшілік 'sudo' тобында"
+    },
+    {
+      "severity": "MEDIUM",
+      "message": "sudoers: құпиясөзсіз sudo — claude ALL=(ALL) NOPASSWD: ALL"
+    },
+    {
+      "severity": "HIGH",
+      "message": "барлығына жазуға ашық файл: /tmp/audit_demo/bad.sh"
+    },
+    {
+      "severity": "HIGH",
+      "message": "sticky bit-сіз world-writable каталог: /tmp/audit_demo/open"
+    },
+    {
+      "severity": "MEDIUM",
+      "message": "SUID файл: /tmp/audit_demo/tool"
+    },
+    {
+      "severity": "HIGH",
+      "message": "777 құқықты файл: /tmp/audit_demo/bad.sh"
+    }
+  ]
+}

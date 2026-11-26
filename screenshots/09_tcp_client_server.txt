@@ -1,12 +1,12 @@
-# 12-апта: TCP сервер мен клиент | 2026-11-26 19:37:12 +05
+# 12-апта: TCP сервер мен клиент | 2026-11-26 19:38:28 +05
 root@vm:~/sysnet-admin# date
-Thu Nov 26 19:37:12 +05 2026
+Thu Nov 26 19:38:28 +05 2026
 root@vm:~/sysnet-admin# python3 src/sysnet_admin.py net server --port 5050 --duration 8 > /tmp/srv.log 2>&1 &
 root@vm:~/sysnet-admin# sleep 1.5
 root@vm:~/sysnet-admin# python3 src/sysnet_admin.py net client STATUS "FILES /etc/apt" USERS FOO QUIT
 > STATUS
-[OK] 2026-11-26 19:37:05 хост=vm
-  CPU 0.0% | RAM 408/8023 MB (5.1%) | Диск 28.6% | load [0.28, 0.09, 0.02]
+[OK] 2026-11-26 19:38:21 хост=vm
+  CPU 0.5% | RAM 418/8023 MB (5.2%) | Диск 28.6% | load [0.08, 0.07, 0.01]
   Процестер: 68 | сервер: EpollSelector, клиенттер=1, барлығы қабылданды=1, пик=1
 > FILES /etc/apt
 [OK] /etc/apt (7 жазба)

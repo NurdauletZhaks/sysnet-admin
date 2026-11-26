@@ -68,7 +68,8 @@ def idle_client(port, out):
 
 def run_backend(backend, clients, requests, timeout):
     port = free_port()
-    srv = SysNetServer("127.0.0.1", port, max_clients=clients + 4, timeout=timeout, backend=backend)
+    srv = SysNetServer("127.0.0.1", port, max_clients=clients + 4, timeout=timeout, backend=backend,
+                       verbose=False)
     th = threading.Thread(target=srv.serve_forever, daemon=True)
     th.start()
     time.sleep(0.4)

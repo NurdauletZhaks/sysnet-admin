@@ -1,13 +1,13 @@
-# Барлық модульдік тесттер | 2026-11-26 19:37:41 +05
+# Барлық модульдік тесттер | 2026-11-26 19:38:48 +05
 root@vm:~/sysnet-admin# date
-Thu Nov 26 19:37:41 +05 2026
+Thu Nov 26 19:38:48 +05 2026
 root@vm:~/sysnet-admin# python3 -m unittest discover -s tests 2>&1 | grep -v SERVER | tail -n 4
 ----------------------------------------------------------------------
-Ran 28 tests in 4.968s
+Ran 28 tests in 5.103s
 
 OK
 root@vm:~/sysnet-admin# python3 -m unittest discover -s tests -v 2>&1 | grep -E ' \.\.\. ' | sed 's/(test_sysnet\.//; s/)//' | head -n 28
-test_broken_config_falls_back TestConfig.test_broken_config_falls_back ... [WARN] Конфигурация оқылмады (Expecting property name enclosed in double quotes: line 1 column 3 (char 2)); әдепкі мәндер қолданылады
+test_broken_config_falls_back TestConfig.test_broken_config_falls_back ... ok
 test_partial_override TestConfig.test_partial_override ... ok
 test_human_size TestFileSystem.test_human_size ... ok
 test_missing_path TestFileSystem.test_missing_path ... ok
@@ -28,11 +28,11 @@ test_response TestProtocol.test_response ... ok
 test_dangerous_perms_detected TestSecurity.test_dangerous_perms_detected ... ok
 test_perm_conversion TestSecurity.test_perm_conversion ... ok
 test_users_audit TestSecurity.test_users_audit ... ok
-test_auth TestServer.test_auth ... [SERVER] 127.0.0.1:58343 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=30s; auth=иә
+test_auth TestServer.test_auth ... ok
 test_client_server_down TestServer.test_client_server_down ... ok
-test_commands TestServer.test_commands ... [SERVER] 127.0.0.1:45653 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=5s; auth=жоқ
-test_files_outside_root_denied TestServer.test_files_outside_root_denied ... [SERVER] 127.0.0.1:39531 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=30s; auth=жоқ
-test_max_clients TestServer.test_max_clients ... [SERVER] 127.0.0.1:45433 тыңдалуда; backend=EpollSelector; max_clients=2; timeout=30s; auth=жоқ
-test_select_and_poll_backends TestServer.test_select_and_poll_backends ... [SERVER] 127.0.0.1:35551 тыңдалуда; backend=SelectSelector; max_clients=16; timeout=30s; auth=жоқ
-test_timeout_and_disconnect TestServer.test_timeout_and_disconnect ... [SERVER] 127.0.0.1:37653 тыңдалуда; backend=EpollSelector; max_clients=16; timeout=1s; auth=жоқ
+test_commands TestServer.test_commands ... ok
+test_files_outside_root_denied TestServer.test_files_outside_root_denied ... ok
+test_max_clients TestServer.test_max_clients ... ok
+test_select_and_poll_backends TestServer.test_select_and_poll_backends ... ok
+test_timeout_and_disconnect TestServer.test_timeout_and_disconnect ... ok
 root@vm:~/sysnet-admin# █

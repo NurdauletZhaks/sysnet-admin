@@ -4539,3 +4539,1614 @@
 2026-11-26 19:37:40 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:36928 reason=connection reset (RST) cmds=0 dur=0.0s
 2026-11-26 19:37:41 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:36936 reason=timeout cmds=0 dur=1.0s
 2026-11-26 19:37:41 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 0, 'commands': 0, 'timeouts': 1, 'resets': 1, 'peak': 2}
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='hostname'
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='hostname'
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='id'
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='id'
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='whoami' child=1198
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='date' child=1198
+2026-11-26 19:38:15 | INFO    | user=root | action=ipc.pipe | result=DENIED | cmd='reboot' child=1198
+2026-11-26 19:38:16 | WARNING | user=root | action=monitor.threshold | result=WARN | cpu_percent=95 > 80
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:57903 backend=EpollSelector
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:40756 active=1
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:40760 active=2
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:57903 attempt=1
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:40756 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:40760 cmd=STATUS auth жоқ
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.request | result=ERR | cmd=STATUS
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:40760 cmd=AUTH токен қате
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.request | result=ERR | cmd=AUTH wrong
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:40760 cmd=AUTH arg=test-token-123
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.request | result=OK | cmd=AUTH test-token-123
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:40760 cmd=STATUS arg=None
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:40760 reason=client disconnected (FIN) cmds=4 dur=0.0s
+2026-11-26 19:38:16 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 4, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:59151 attempt=1 [Errno 111] Connection refused
+2026-11-26 19:38:16 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:59151 attempt=2 [Errno 111] Connection refused
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:37451 backend=EpollSelector
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:37451 attempt=1
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:48586 active=1
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:48602 active=2
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:48586 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:48602 cmd=PING arg=None
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:48602 cmd=STATUS arg=None
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:48602 cmd=FILES arg=/etc
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:48602 cmd=USERS arg=None
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:48602 cmd=NET arg=None
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=OK | cmd=NET
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:48602 cmd=BLABLA белгісіз
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=ERR | cmd=BLABLA
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:48602 cmd=FILES каталог емес немесе жоқ: /no/such
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /no/such
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:48602 cmd=QUIT arg=None
+2026-11-26 19:38:17 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:48602 reason=QUIT cmds=8 dur=0.0s
+2026-11-26 19:38:17 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 8, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:57757 backend=EpollSelector
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:50792 active=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:57757 attempt=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:50792 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:50802 active=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:50802 cmd=FILES /etc рұқсат етілген түбірден (/tmp/tmpywp06qbh) тыс
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /etc
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:50802 cmd=FILES arg=/tmp/tmpywp06qbh
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /tmp/tmpywp06qbh
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:50802 reason=server shutdown cmds=2 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:35193 backend=EpollSelector
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52250 active=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35193 attempt=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52258 active=2
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52250 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:52258 cmd=PING arg=None
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35193 attempt=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52260 active=2
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:52260 cmd=PING arg=None
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=FAIL | client=127.0.0.1:52274 шектен асты
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52258 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52260 reason=server shutdown cmds=1 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 1, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:54087 backend=SelectSelector
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:38080 active=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:38092 active=2
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:54087 attempt=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:38080 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:38092 cmd=PING arg=None
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:38092 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:60305 backend=PollSelector
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:51876 active=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:51878 active=2
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:51876 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60305 attempt=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:51878 cmd=PING arg=None
+2026-11-26 19:38:18 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:51878 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:53165 backend=EpollSelector
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:55478 active=1
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:55482 active=2
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:55478 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:55488 active=2
+2026-11-26 19:38:18 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:55482 reason=connection reset (RST) cmds=0 dur=0.0s
+2026-11-26 19:38:19 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:55488 reason=timeout cmds=0 dur=1.0s
+2026-11-26 19:38:19 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 0, 'commands': 0, 'timeouts': 1, 'resets': 1, 'peak': 2}
+2026-11-26 19:38:19 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:5050 backend=EpollSelector
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:47094 active=1
+2026-11-26 19:38:21 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:5050 attempt=1
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:47094 cmd=STATUS arg=None
+2026-11-26 19:38:21 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:47094 cmd=FILES arg=/etc/apt
+2026-11-26 19:38:21 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc/apt
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:47094 cmd=USERS arg=None
+2026-11-26 19:38:21 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:47094 cmd=FOO белгісіз
+2026-11-26 19:38:21 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FOO
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:47094 cmd=QUIT arg=None
+2026-11-26 19:38:21 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:47094 reason=QUIT cmds=5 dur=0.0s
+2026-11-26 19:38:21 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:27 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 1, 'rejected': 0, 'commands': 5, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:59833 backend=SelectSelector
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45402 active=1
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:59833 attempt=1
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45410 active=2
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:59833 attempt=1
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45418 active=3
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:59833 attempt=1
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:59833 attempt=1
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45428 active=4
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45442 active=5
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:59833 attempt=1
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45452 active=6
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45466 active=7
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45466 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45466 reason=connection reset (RST) cmds=1 dur=0.0s
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:28 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:28 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45452 cmd=QUIT arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45452 reason=QUIT cmds=41 dur=0.2s
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45402 cmd=QUIT arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45402 reason=QUIT cmds=41 dur=0.2s
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45410 cmd=QUIT arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45410 reason=QUIT cmds=41 dur=0.2s
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=PING arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45428 cmd=QUIT arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=STATUS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45428 reason=QUIT cmds=41 dur=0.2s
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=FILES arg=/etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=USERS arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45442 cmd=QUIT arg=None
+2026-11-26 19:38:29 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45442 reason=QUIT cmds=41 dur=0.2s
+2026-11-26 19:38:29 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:31 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:45418 reason=timeout cmds=0 dur=2.3s
+2026-11-26 19:38:31 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 7, 'rejected': 0, 'commands': 206, 'timeouts': 1, 'resets': 1, 'peak': 7}
+2026-11-26 19:38:31 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:60909 backend=PollSelector
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49622 active=1
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60909 attempt=1
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60909 attempt=1
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49644 active=2
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49628 active=3
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60909 attempt=1
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49652 active=4
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49656 active=5
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60909 attempt=1
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49666 active=6
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60909 attempt=1
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49682 active=7
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49682 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49682 reason=connection reset (RST) cmds=1 dur=0.0s
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49644 cmd=QUIT arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49644 reason=QUIT cmds=41 dur=0.2s
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49628 cmd=QUIT arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49628 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49652 cmd=QUIT arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49652 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49656 cmd=QUIT arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49656 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=PING arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=STATUS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=FILES arg=/etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=USERS arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49666 cmd=QUIT arg=None
+2026-11-26 19:38:32 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49666 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:32 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:34 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:49622 reason=timeout cmds=0 dur=2.3s
+2026-11-26 19:38:34 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 7, 'rejected': 0, 'commands': 206, 'timeouts': 1, 'resets': 1, 'peak': 7}
+2026-11-26 19:38:34 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:35081 backend=EpollSelector
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45196 active=1
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35081 attempt=1
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35081 attempt=1
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35081 attempt=1
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45212 active=2
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45218 active=3
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45232 active=4
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35081 attempt=1
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45236 active=5
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:35081 attempt=1
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45240 active=6
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45250 active=7
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45250 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45250 reason=connection reset (RST) cmds=1 dur=0.0s
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=PING arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45240 cmd=QUIT arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=STATUS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45240 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45218 cmd=QUIT arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45236 cmd=QUIT arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=FILES arg=/etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45218 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45236 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=USERS arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45232 cmd=QUIT arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45212 cmd=QUIT arg=None
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45232 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:35 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:35 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45212 reason=QUIT cmds=41 dur=0.3s
+2026-11-26 19:38:37 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:45196 reason=timeout cmds=0 dur=2.3s
+2026-11-26 19:38:37 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 7, 'rejected': 0, 'commands': 206, 'timeouts': 1, 'resets': 1, 'peak': 7}
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='hostname'
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='hostname'
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='id'
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='id'
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='whoami' child=1271
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='date' child=1271
+2026-11-26 19:38:38 | INFO    | user=root | action=ipc.pipe | result=DENIED | cmd='reboot' child=1271
+2026-11-26 19:38:39 | WARNING | user=root | action=monitor.threshold | result=WARN | cpu_percent=95 > 80
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:38481 backend=EpollSelector
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:58636 active=1
+2026-11-26 19:38:39 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:38481 attempt=1
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:58638 active=2
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:58636 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:58638 cmd=STATUS auth жоқ
+2026-11-26 19:38:39 | INFO    | user=root | action=net.client.request | result=ERR | cmd=STATUS
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:58638 cmd=AUTH токен қате
+2026-11-26 19:38:39 | INFO    | user=root | action=net.client.request | result=ERR | cmd=AUTH wrong
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:58638 cmd=AUTH arg=test-token-123
+2026-11-26 19:38:39 | INFO    | user=root | action=net.client.request | result=OK | cmd=AUTH test-token-123
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:58638 cmd=STATUS arg=None
+2026-11-26 19:38:39 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:58638 reason=client disconnected (FIN) cmds=4 dur=0.0s
+2026-11-26 19:38:39 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 4, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:39 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:33819 attempt=1 [Errno 111] Connection refused
+2026-11-26 19:38:40 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:33819 attempt=2 [Errno 111] Connection refused
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:53787 backend=EpollSelector
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:46556 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:46556 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:46570 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:53787 attempt=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46570 cmd=PING arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46570 cmd=STATUS arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46570 cmd=FILES arg=/etc
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46570 cmd=USERS arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46570 cmd=NET arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=NET
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:46570 cmd=BLABLA белгісіз
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=ERR | cmd=BLABLA
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:46570 cmd=FILES каталог емес немесе жоқ: /no/such
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /no/such
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46570 cmd=QUIT arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:46570 reason=QUIT cmds=8 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 8, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:53135 backend=EpollSelector
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52556 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:53135 attempt=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:52560 active=2
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52556 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:52560 cmd=FILES /etc рұқсат етілген түбірден (/tmp/tmpynzzhemg) тыс
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /etc
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:52560 cmd=FILES arg=/tmp/tmpynzzhemg
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /tmp/tmpynzzhemg
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:52560 reason=client disconnected (FIN) cmds=2 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:36851 backend=EpollSelector
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45690 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:36851 attempt=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45690 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45700 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45700 cmd=PING arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:36851 attempt=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:45716 active=2
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:45716 cmd=PING arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=FAIL | client=127.0.0.1:45732 шектен асты
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45700 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:45716 reason=server shutdown cmds=1 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 1, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:43805 backend=SelectSelector
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:39974 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:39976 active=2
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:43805 attempt=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:39974 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:39976 cmd=PING arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:39976 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:44747 backend=PollSelector
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:46378 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:44747 attempt=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:46378 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:46394 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:46394 cmd=PING arg=None
+2026-11-26 19:38:41 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:46394 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:50579 backend=EpollSelector
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49490 active=1
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49492 active=2
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49490 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49500 active=2
+2026-11-26 19:38:41 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49492 reason=connection reset (RST) cmds=0 dur=0.0s
+2026-11-26 19:38:42 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:49500 reason=timeout cmds=0 dur=1.0s
+2026-11-26 19:38:43 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 0, 'commands': 0, 'timeouts': 1, 'resets': 1, 'peak': 2}
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='hostname'
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='hostname'
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.fifo.server | result=OK | cmd='id'
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.fifo.client | result=OK | cmd='id'
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='whoami' child=1309
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.pipe | result=OK | cmd='date' child=1309
+2026-11-26 19:38:43 | INFO    | user=root | action=ipc.pipe | result=DENIED | cmd='reboot' child=1309
+2026-11-26 19:38:44 | WARNING | user=root | action=monitor.threshold | result=WARN | cpu_percent=95 > 80
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:60191 backend=EpollSelector
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:37956 active=1
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:37956 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:44 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:60191 attempt=1
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:37964 active=1
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:37964 cmd=STATUS auth жоқ
+2026-11-26 19:38:44 | INFO    | user=root | action=net.client.request | result=ERR | cmd=STATUS
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:37964 cmd=AUTH токен қате
+2026-11-26 19:38:44 | INFO    | user=root | action=net.client.request | result=ERR | cmd=AUTH wrong
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37964 cmd=AUTH arg=test-token-123
+2026-11-26 19:38:44 | INFO    | user=root | action=net.client.request | result=OK | cmd=AUTH test-token-123
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:37964 cmd=STATUS arg=None
+2026-11-26 19:38:44 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:37964 reason=client disconnected (FIN) cmds=4 dur=0.0s
+2026-11-26 19:38:44 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 4, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:38:44 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:59355 attempt=1 [Errno 111] Connection refused
+2026-11-26 19:38:45 | INFO    | user=root | action=net.client.connect | result=FAIL | 127.0.0.1:59355 attempt=2 [Errno 111] Connection refused
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:50531 backend=EpollSelector
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:50531 attempt=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:54240 active=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:54252 active=2
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:54240 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:54252 cmd=PING arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:54252 cmd=STATUS arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=STATUS
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:54252 cmd=FILES arg=/etc
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /etc
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:54252 cmd=USERS arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=USERS
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:54252 cmd=NET arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=NET
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:54252 cmd=BLABLA белгісіз
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=ERR | cmd=BLABLA
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=FAIL | client=127.0.0.1:54252 cmd=FILES каталог емес немесе жоқ: /no/such
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /no/such
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:54252 cmd=QUIT arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:54252 reason=QUIT cmds=8 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=QUIT
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 8, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:44701 backend=EpollSelector
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:53074 active=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:44701 attempt=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:53074 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:53090 active=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=DENIED | client=127.0.0.1:53090 cmd=FILES /etc рұқсат етілген түбірден (/tmp/tmpeji0w6w8) тыс
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=ERR | cmd=FILES /etc
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:53090 cmd=FILES arg=/tmp/tmpeji0w6w8
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=FILES /tmp/tmpeji0w6w8
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:53090 reason=client disconnected (FIN) cmds=2 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 1}
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:57135 backend=EpollSelector
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:57135 attempt=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:60514 active=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:60522 active=2
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:60514 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:60522 cmd=PING arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:57135 attempt=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:60538 active=2
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:60538 cmd=PING arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=FAIL | client=127.0.0.1:60540 шектен асты
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:60522 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:60538 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 1, 'commands': 2, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:38005 backend=SelectSelector
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:34396 active=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:38005 attempt=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:34412 active=2
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:34396 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:34412 cmd=PING arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:34412 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:55473 backend=PollSelector
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49502 active=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:49506 active=2
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.connect | result=OK | 127.0.0.1:55473 attempt=1
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49502 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.cmd | result=OK | client=127.0.0.1:49506 cmd=PING arg=None
+2026-11-26 19:38:46 | INFO    | user=root | action=net.client.request | result=OK | cmd=PING
+2026-11-26 19:38:46 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:49506 reason=client disconnected (FIN) cmds=1 dur=0.0s
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 2, 'rejected': 0, 'commands': 1, 'timeouts': 0, 'resets': 0, 'peak': 2}
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.start | result=OK | 127.0.0.1:39423 backend=EpollSelector
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:48182 active=1
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:48182 reason=client disconnected (FIN) cmds=0 dur=0.0s
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:48190 active=1
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.close | result=OK | client=127.0.0.1:48190 reason=connection reset (RST) cmds=0 dur=0.0s
+2026-11-26 19:38:47 | INFO    | user=root | action=net.server.accept | result=OK | client=127.0.0.1:48200 active=1
+2026-11-26 19:38:48 | INFO    | user=root | action=net.server.close | result=TIMEOUT | client=127.0.0.1:48200 reason=timeout cmds=0 dur=1.0s
+2026-11-26 19:38:48 | INFO    | user=root | action=net.server.stop | result=OK | stats={'accepted': 3, 'rejected': 0, 'commands': 0, 'timeouts': 1, 'resets': 1, 'peak': 1}

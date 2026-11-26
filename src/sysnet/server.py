@@ -41,12 +41,13 @@ class ClientState:
 
 class SysNetServer:
     def __init__(self, host="127.0.0.1", port=5050, max_clients=16, timeout=30,
-                 token=None, backend="auto", allowed_root="/"):
+                 token=None, backend="auto", allowed_root="/", verbose=True):
         self.host, self.port = host, port
         self.max_clients = max_clients
         self.timeout = timeout
         self.token = token
         self.allowed_root = os.path.abspath(allowed_root)
+        self.verbose = verbose
         if backend == "select":
             self.sel = selectors.SelectSelector()
         elif backend == "poll":
@@ -266,9 +267,10 @@ class SysNetServer:
             signal.signal(signal.SIGINT, self.stop)
             signal.signal(signal.SIGTERM, self.stop)
         threading.Thread(target=self._cpu_sampler, daemon=True).start()
-        print(f"[SERVER] {self.host}:{self.port} тыңдалуда; backend={self.backend}; "
+        if self.verbose:
+            print(f"[SERVER] {self.host}:{self.port} тыңдалуда; backend={self.backend}; "
               f"max_clients={self.max_clients}; timeout={self.timeout}s; "
-              f"auth={'иә' if self.token else 'жоқ'}", flush=True)
+                  f"auth={'иә' if self.token else 'жоқ'}", flush=True)
         log_action("net.server.start", "OK", f"{self.host}:{self.port} backend={self.backend}")
         started = time.monotonic()
         try:
@@ -291,5 +293,6 @@ class SysNetServer:
             self.sel.unregister(lsock)
             lsock.close()
             self.sel.close()
-            print(f"[SERVER] тоқтатылды. Статистика: {self.stats}", flush=True)
+            if self.verbose:
+                print(f"[SERVER] тоқтатылды. Статистика: {self.stats}", flush=True)
             log_action("net.server.stop", "OK", f"stats={self.stats}")

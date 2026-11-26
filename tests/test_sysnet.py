@@ -31,7 +31,7 @@ def free_port():
 
 def start_server(**kw):
     port = free_port()
-    srv = SysNetServer(host="127.0.0.1", port=port, **kw)
+    srv = SysNetServer(host="127.0.0.1", port=port, verbose=False, **kw)
     th = threading.Thread(target=srv.serve_forever, daemon=True)
     th.start()
     for _ in range(50):
@@ -87,7 +87,10 @@ class TestConfig(unittest.TestCase):
     def test_broken_config_falls_back(self):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
             fh.write("{ бұл JSON емес")
-        cfg = config.load_config(fh.name)
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()) as buf:
+            cfg = config.load_config(fh.name)
+        self.assertIn("WARN", buf.getvalue())
         self.assertEqual(cfg["server"]["port"], 5050)
         os.remove(fh.name)
 

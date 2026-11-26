@@ -1,0 +1,741 @@
+ҚҰҚЫҚ       OCT   ИЕСІ      ТОБЫ        ӨЛШЕМ ӨЗГЕРТІЛДІ          ТҮРІ               ЖОЛ
+drwxr-xr-x  0755  root      root         4.0K 2026-11-26 19:22:00 каталог            /etc
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/.java
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/ImageMagick-6
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/PackageKit
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/X11
+drwxr-xr-x  0755  root      root        12.0K 2026-11-20 03:49:11 каталог            /etc/alternatives
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/apparmor.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:39:10 каталог            /etc/apt
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/bash_completion.d
+drwxr-xr-x  0755  root      root         4.0K 2026-10-12 12:36:16 каталог            /etc/binfmt.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/ca-certificates
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/chromium
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/containerd
+drwx------  0700  root      root         4.0K 2026-10-12 12:36:16 каталог            /etc/credstore
+drwx------  0700  root      root         4.0K 2026-10-12 12:36:16 каталог            /etc/credstore.encrypted
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/cron.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/cron.daily
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/dbus-1
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/dconf
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/debuginfod
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/default
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:49:12 каталог            /etc/dictionaries-common
+drwxr-xr-x  0755  root      root         4.0K 2026-11-04 02:41:31 каталог            /etc/docker
+drwxr-xr-x  0755  root      root         4.0K 2026-11-21 08:34:44 каталог            /etc/dpkg
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/emacs
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:39:10 каталог            /etc/fonts
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/gdb
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:45:41 каталог            /etc/glvnd
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/gnutls
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/gss
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/gtk-3.0
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/init.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:45:47 каталог            /etc/java
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/java-21-openjdk
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/kernel
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/ld.so.conf.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:45:55 каталог            /etc/libpaper.d
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/libreoffice
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/logcheck
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/logrotate.d
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/matplotlib
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/modules-load.d
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/nix
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/openal
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:49:11 каталог            /etc/openni2
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/opt
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/pam.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/perl
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/php
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/polkit-1
+drwxr-xr-x  0755  postgres  postgres     4.0K 2026-11-19 23:58:01 каталог            /etc/postgresql
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/postgresql-common
+drwxr-xr-x  0755  root      root         4.0K 2026-11-26 19:22:00 каталог            /etc/profile.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/pulse
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/python3
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/python3.11
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/python3.12
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/python3.13
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc0.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc1.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc2.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc3.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc4.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc5.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rc6.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/rcS.d
+drwxrws---  2770  redis     redis        4.0K 2026-11-19 23:58:01 каталог            /etc/redis
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/security
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/selinux
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/sensors.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/sgml
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/skel
+drwxr-xr-x  0755  root      root         4.0K 2026-11-26 19:22:00 каталог            /etc/ssl
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/sudoers.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/sysctl.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/systemd
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/terminfo
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:45:46 каталог            /etc/texmf
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:49:11 каталог            /etc/timidity
+drwxr-xr-x  0755  root      root         4.0K 2026-10-12 12:36:16 каталог            /etc/tmpfiles.d
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/update-motd.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/vim
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/vulkan
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/xdg
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/xml
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/zsh
+-rw-------  0600  root      root           0B 2026-11-19 23:58:01 қарапайым файл     /etc/.pwd.lock
+-rw-r--r--  0644  root      root          15B 2023-01-09 12:38:51 қарапайым файл     /etc/LatexMk
+-rw-r--r--  0644  root      root         3.4K 2023-07-05 22:42:39 қарапайым файл     /etc/adduser.conf
+-rw-r--r--  0644  root      root         2.4K 1980-01-02 05:00:00 қарапайым файл     /etc/bash.bashrc
+-rw-r--r--  0644  root      root         172B 1980-01-02 05:00:00 қарапайым файл     /etc/bashrc
+-rw-r--r--  0644  root      root         351B 2026-11-26 19:22:00 қарапайым файл     /etc/bazel.bazelrc
+-rw-r--r--  0644  root      root         367B 2026-11-19 23:58:01 қарапайым файл     /etc/bindresvport.blacklist
+-rw-r--r--  0644  root      root         5.2K 1980-01-02 05:00:00 қарапайым файл     /etc/ca-certificates.conf
+-rw-r--r--  0644  root      root         2.9K 2026-11-19 23:58:01 қарапайым файл     /etc/debconf.conf
+-rw-r--r--  0644  root      root          11B 2026-11-19 23:58:01 қарапайым файл     /etc/debian_version
+-rw-r--r--  0644  root      root         1.7K 2023-07-05 22:42:39 қарапайым файл     /etc/deluser.conf
+-rw-r--r--  0644  root      root         685B 2026-11-19 23:58:01 қарапайым файл     /etc/e2scrub.conf
+-rw-r--r--  0644  root      root         106B 2026-11-19 23:58:01 қарапайым файл     /etc/environment
+-rw-r--r--  0644  root      root         1.8K 2022-10-18 03:36:59 қарапайым файл     /etc/ethertypes
+-rw-r--r--  0644  root      root          37B 1980-01-02 05:00:00 қарапайым файл     /etc/fstab
+-rw-r--r--  0644  root      root         711B 2026-11-20 03:47:11 қарапайым файл     /etc/fuse.conf
+-rw-r--r--  0644  root      root         2.5K 2026-11-19 23:58:01 қарапайым файл     /etc/gai.conf
+-rw-r--r--  0644  root      root         140B 1980-01-02 05:00:00 қарапайым файл     /etc/gitconfig
+-rw-r--r--  0644  root      root         3.9K 2026-02-10 02:03:28 қарапайым файл     /etc/gprofng.rc
+-rw-r--r--  0644  root      root         959B 2026-11-19 23:58:01 қарапайым файл     /etc/group
+-rw-r-----  0640  root      shadow       853B 2026-11-19 23:58:01 қарапайым файл     /etc/gshadow
+-rw-r--r--  0644  root      root          92B 2026-11-19 23:58:01 қарапайым файл     /etc/host.conf
+-rw-r--r--  0644  root      root           3B 2026-11-26 19:21:48 қарапайым файл     /etc/hostname
+-rw-r--r--  0644  root      root          49B 2026-11-26 19:21:48 қарапайым файл     /etc/hosts
+-rw-r--r--  0644  root      root         1.8K 2024-03-31 13:21:18 қарапайым файл     /etc/inputrc
+-rw-r--r--  0644  root      root          26B 2026-11-19 23:58:01 қарапайым файл     /etc/issue
+-rw-r--r--  0644  root      root          19B 2026-11-19 23:58:01 қарапайым файл     /etc/issue.net
+-rw-r--r--  0644  root      root        53.4K 2026-11-20 03:59:35 қарапайым файл     /etc/ld.so.cache
+-rw-r--r--  0644  root      root          34B 2026-11-19 23:58:01 қарапайым файл     /etc/ld.so.conf
+-rw-r--r--  0644  root      root         267B 2026-11-19 23:58:01 қарапайым файл     /etc/legal
+-rw-r--r--  0644  root      root         191B 2026-11-19 23:58:01 қарапайым файл     /etc/libaudit.conf
+-rw-r--r--  0644  root      root         2.9K 2026-11-05 22:18:26 қарапайым файл     /etc/locale.alias
+-rw-r--r--  0644  root      root          48B 2026-11-19 23:58:01 қарапайым файл     /etc/locale.conf
+-rw-r--r--  0644  root      root         9.3K 2026-11-19 23:58:01 қарапайым файл     /etc/locale.gen
+lrwxrwxrwx  0777  root      root          27B 2026-11-19 23:58:01 символдық сілтеме  /etc/localtime
+-rw-r--r--  0644  root      root        12.1K 2026-11-19 23:58:01 қарапайым файл     /etc/login.defs
+-rw-r--r--  0644  root      root         104B 2026-11-19 23:58:01 қарапайым файл     /etc/lsb-release
+-rw-r--r--  0644  root      root          33B 1980-01-02 05:00:00 қарапайым файл     /etc/machine-id
+-rw-r--r--  0644  root      root         111B 2024-03-31 12:35:22 қарапайым файл     /etc/magic
+-rw-r--r--  0644  root      root         111B 2024-03-31 12:35:22 қарапайым файл     /etc/magic.mime
+-rw-r--r--  0644  root      root        73.4K 2023-07-12 18:08:08 қарапайым файл     /etc/mime.types
+-rw-r--r--  0644  root      root         744B 2026-11-19 23:58:01 қарапайым файл     /etc/mke2fs.conf
+lrwxrwxrwx  0777  root      root          19B 2026-11-19 23:58:01 символдық сілтеме  /etc/mtab
+-rw-r--r--  0644  root      root        11.2K 2023-05-23 17:56:42 қарапайым файл     /etc/nanorc
+-rw-r--r--  0644  root      root         767B 2024-03-31 07:18:35 қарапайым файл     /etc/netconfig
+-rw-r--r--  0644  root      root          91B 2025-10-10 16:20:06 қарапайым файл     /etc/networks
+-rwxr-xr-x  0755  root      root         243B 2023-10-19 19:02:56 қарапайым файл     /etc/nftables.conf
+-rw-r--r--  0644  root      root         494B 2022-08-02 20:34:43 қарапайым файл     /etc/nsswitch.conf
+lrwxrwxrwx  0777  root      root          21B 2026-09-06 19:29:43 символдық сілтеме  /etc/os-release
+-rw-r--r--  0644  root      root         552B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.conf
+-rw-r--r--  0644  root      root           3B 2026-11-20 03:45:54 қарапайым файл     /etc/papersize
+-rw-r--r--  0644  root      root         2.7K 2026-11-19 23:58:01 қарапайым файл     /etc/passwd
+-rw-r--r--  0644  root      root          26B 2026-11-20 04:14:58 қарапайым файл     /etc/pip.conf
+-rw-r--r--  0644  root      root         582B 2026-02-06 12:19:11 қарапайым файл     /etc/profile
+-rw-r--r--  0644  root      root         3.1K 2022-10-18 03:19:05 қарапайым файл     /etc/protocols
+-rw-r--r--  0644  root      root         116B 2026-11-20 03:47:11 қарапайым файл     /etc/puppeteer-config.json
+-rw-r--r--  0644  root      root          67B 2026-11-26 19:21:48 қарапайым файл     /etc/resolv.conf
+lrwxrwxrwx  0777  root      root          13B 2026-07-20 19:38:13 символдық сілтеме  /etc/rmt
+-rw-r--r--  0644  root      root         911B 2022-10-18 03:24:22 қарапайым файл     /etc/rpc
+-rw-r--r--  0644  root      root        10.3K 2024-03-31 07:31:19 қарапайым файл     /etc/sensors3.conf
+-rw-r--r--  0644  root      root        12.5K 2021-03-28 03:32:57 қарапайым файл     /etc/services
+-rw-r-----  0640  root      shadow       1.3K 2026-11-19 23:58:01 қарапайым файл     /etc/shadow
+-rw-r--r--  0644  root      root         132B 2026-11-19 23:58:01 қарапайым файл     /etc/shells
+-rw-r--r--  0644  root      root           0B 2026-11-19 23:58:01 қарапайым файл     /etc/subgid
+-rw-r--r--  0644  root      root           0B 2026-11-19 23:58:01 қарапайым файл     /etc/subuid
+-rw-r--r--  0644  root      root         4.2K 2026-10-06 18:51:33 қарапайым файл     /etc/sudo.conf
+-rw-r--r--  0644  root      root         9.6K 2026-10-06 18:51:33 қарапайым файл     /etc/sudo_logsrvd.conf
+-r--r-----  0440  root      root         1.8K 1980-01-02 05:00:00 қарапайым файл     /etc/sudoers
+-rw-r--r--  0644  root      root         2.2K 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.conf
+-rw-r--r--  0644  root      root           8B 2026-11-19 23:58:01 қарапайым файл     /etc/timezone
+-rw-r--r--  0644  root      root         1.2K 2023-01-27 18:29:51 қарапайым файл     /etc/ucf.conf
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/vconsole.conf
+-rw-r--r--  0644  root      root          51B 2022-03-07 10:13:23 қарапайым файл     /etc/vdpau_wrapper.cfg
+-rw-r--r--  0644  root      root         4.8K 2026-08-20 05:00:36 қарапайым файл     /etc/wgetrc
+-rw-r--r--  0644  root      root         681B 2026-11-19 23:58:01 қарапайым файл     /etc/xattr.conf
+-rw-r--r--  0644  root      root         172B 1980-01-02 05:00:00 қарапайым файл     /etc/zshrc
+lrwxrwxrwx  0777  root      root          14B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc2.d/S01dbus
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc2.d/S01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc2.d/S01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc2.d/S01redis-server
+-rw-r--r--  0644  root      root         459B 1980-01-02 05:00:00 қарапайым файл     /etc/matplotlib/matplotlibrc
+-rw-r--r--  0644  root      root         2.0K 2026-11-19 23:58:01 қарапайым файл     /etc/selinux/semanage.conf
+-rw-r--r--  0644  root      root          44B 2026-11-19 23:58:01 қарапайым файл     /etc/ld.so.conf.d/libc.conf
+-rw-r--r--  0644  root      root         100B 2026-11-19 23:58:01 қарапайым файл     /etc/ld.so.conf.d/x86_64-linux-gnu.conf
+-rw-r--r--  0644  root      root         446B 2026-11-19 23:58:01 қарапайым файл     /etc/dpkg/dpkg.cfg
+-rw-r--r--  0644  root      root         260B 2024-09-27 00:14:01 қарапайым файл     /etc/dpkg/shlibs.default
+-rw-r--r--  0644  root      root         253B 2024-09-27 00:14:01 қарапайым файл     /etc/dpkg/shlibs.override
+-rw-r--r--  0644  root      root         886B 2026-11-12 15:13:41 қарапайым файл     /etc/containerd/config.toml
+-rw-r--r--  0644  root      root         1.0K 2026-11-19 23:58:01 қарапайым файл     /etc/xml/catalog
+-rw-r--r--  0644  root      root         893B 2026-11-19 23:58:01 қарапайым файл     /etc/xml/catalog.old
+-rw-r--r--  0644  root      root         526B 2026-11-19 23:58:01 қарапайым файл     /etc/xml/polkitd.xml
+-rw-r--r--  0644  root      root         365B 2026-11-19 23:58:01 қарапайым файл     /etc/xml/polkitd.xml.old
+-rw-r--r--  0644  root      root         840B 2026-11-19 23:58:01 қарапайым файл     /etc/xml/xml-core.xml
+-rw-r--r--  0644  root      root         673B 2026-11-19 23:58:01 қарапайым файл     /etc/xml/xml-core.xml.old
+-rw-r--r--  0644  root      root         2.5K 2026-06-16 03:15:40 қарапайым файл     /etc/vim/vimrc
+-rw-r-----  0640  redis     redis      104.1K 2026-10-01 11:59:20 қарапайым файл     /etc/redis/redis.conf
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc0.d/K01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc0.d/K01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc0.d/K01redis-server
+lrwxrwxrwx  0777  root      root          10B 2026-10-12 12:36:16 символдық сілтеме  /etc/modules-load.d/modules.conf
+-rw-r--r--  0644  root      root         3.8K 2024-10-29 16:14:30 қарапайым файл     /etc/libreoffice/psprint.conf
+-rw-r--r--  0644  root      root         803B 2026-09-28 13:35:32 қарапайым файл     /etc/libreoffice/soffice.sh
+-rw-r--r--  0644  root      root         434B 2026-09-28 13:35:32 қарапайым файл     /etc/libreoffice/sofficerc
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc1.d/K01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc1.d/K01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc1.d/K01redis-server
+-rw-r--r--  0644  root      root         1.3K 2026-11-19 23:58:01 қарапайым файл     /etc/postgresql-common/createcluster.conf
+-rw-r--r--  0644  root      root         607B 2026-11-19 23:58:01 қарапайым файл     /etc/postgresql-common/root.crt
+-rw-r--r--  0644  root      root          93B 2024-08-09 07:33:22 қарапайым файл     /etc/postgresql-common/supported_versions
+-rw-r--r--  0644  root      root         1.1K 2023-07-31 13:06:12 қарапайым файл     /etc/postgresql-common/user_clusters
+-rw-r--r--  0644  root      root         1.4K 2024-02-27 22:26:04 қарапайым файл     /etc/systemd/journald.conf
+-rw-r--r--  0644  root      root         1.6K 2026-10-12 12:36:16 қарапайым файл     /etc/systemd/logind.conf
+-rw-r--r--  0644  root      root         1.1K 2024-02-27 22:26:04 қарапайым файл     /etc/systemd/networkd.conf
+-rw-r--r--  0644  root      root         879B 2024-02-27 22:26:04 қарапайым файл     /etc/systemd/pstore.conf
+-rw-r--r--  0644  root      root         1.0K 2024-02-27 22:26:04 қарапайым файл     /etc/systemd/sleep.conf
+-rw-r--r--  0644  root      root         2.3K 2026-10-12 12:36:16 қарапайым файл     /etc/systemd/system.conf
+-rw-r--r--  0644  root      root         1.7K 2026-10-12 12:36:16 қарапайым файл     /etc/systemd/user.conf
+-rw-r--r--  0644  root      root         119B 2024-03-04 23:00:31 қарапайым файл     /etc/gnutls/config
+-rw-r--r--  0644  root      root          94B 2026-11-19 23:58:01 қарапайым файл     /etc/python3/debian_config
+-rw-r--r--  0644  root      root         439B 2026-10-16 19:11:45 қарапайым файл     /etc/bash_completion.d/git-prompt
+-rw-r--r--  0644  root      root         379B 2023-11-08 19:18:12 қарапайым файл     /etc/bash_completion.d/global-python-argcomplete
+-rw-r--r--  0644  root      root         201B 2026-11-19 23:58:01 қарапайым файл     /etc/cron.d/e2scrub_all
+-rw-r--r--  0644  root      root         712B 2024-01-19 06:25:55 қарапайым файл     /etc/cron.d/php
+lrwxrwxrwx  0777  root      root          31B 2026-11-19 23:58:01 символдық сілтеме  /etc/sgml/catalog
+-rw-r--r--  0644  root      root          45B 2023-12-12 07:01:07 қарапайым файл     /etc/sgml/xml-core.cat
+-r--r-----  0440  root      root         1.0K 2024-01-29 22:09:56 қарапайым файл     /etc/sudoers.d/README
+-rw-r--r--  0644  root      root         172B 1980-01-02 05:00:00 қарапайым файл     /etc/zsh/zshrc
+-rw-r--r--  0644  root      root         375B 2013-11-12 20:12:23 қарапайым файл     /etc/openni2/OpenNI.ini
+-rw-r--r--  0644  root      root           0B 2026-11-20 03:49:12 қарапайым файл     /etc/dictionaries-common/ispell-default
+-rwxr-xr-x  0755  root      root         3.1K 2023-12-05 20:36:45 қарапайым файл     /etc/init.d/dbus
+-rwxr-xr-x  0755  root      root         2.9K 2026-11-04 02:39:28 қарапайым файл     /etc/init.d/docker
+-rwxr-xr-x  0755  root      root         1.5K 2023-07-31 13:06:12 қарапайым файл     /etc/init.d/postgresql
+-rwxr-xr-x  0755  root      root         959B 2026-11-19 23:58:01 қарапайым файл     /etc/init.d/procps
+-rwxr-xr-x  0755  root      root         1.6K 2024-01-09 18:42:30 қарапайым файл     /etc/init.d/redis-server
+-rwxr-xr-x  0755  root      root         2.7K 2021-10-19 14:04:11 қарапайым файл     /etc/init.d/x11-common
+-rw-r--r--  0644  root      root         811B 2026-11-20 04:15:07 қарапайым файл     /etc/profile.d/01-locale-fix.sh
+-rw-r--r--  0644  root      root          96B 2026-11-19 23:58:01 қарапайым файл     /etc/profile.d/01-locale-fix.sh.base-files
+-rw-r--r--  0644  root      root          69B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/bun.sh
+-rw-r--r--  0644  root      root         2.2K 2026-11-26 19:22:00 қарапайым файл     /etc/profile.d/ccr-agent-proxy-ca.sh
+lrwxrwxrwx  0777  root      root          46B 2026-11-19 23:58:01 символдық сілтеме  /etc/profile.d/debuginfod.csh
+-rw-r--r--  0644  root      root        1012B 2026-11-20 04:15:07 қарапайым файл     /etc/profile.d/debuginfod.sh
+-rw-r--r--  0644  root      root          70B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/gradle.sh
+-rw-r--r--  0644  root      root          89B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/java.sh
+-rw-r--r--  0644  root      root          67B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/maven.sh
+-rw-r--r--  0644  root      root         172B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/nix.sh
+-rw-r--r--  0644  root      root          34B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/nodejs.sh
+-rw-r--r--  0644  root      root         580B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/nvm.sh
+-rw-r--r--  0644  root      root         450B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/rbenv.sh
+-rw-r--r--  0644  root      root          38B 1980-01-02 05:00:00 қарапайым файл     /etc/profile.d/ruby.sh
+-rw-r--r--  0644  root      root         890B 2024-01-24 06:14:34 қарапайым файл     /etc/gtk-3.0/im-multipress.conf
+-rw-r--r--  0644  root      root         126B 2025-01-28 00:56:56 қарапайым файл     /etc/gtk-3.0/settings.ini
+-rw-r--r--  0644  root      root          30B 2025-03-17 21:03:58 қарапайым файл     /etc/debuginfod/elfutils.urls
+lrwxrwxrwx  0777  root      root          14B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc3.d/S01dbus
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc3.d/S01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc3.d/S01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc3.d/S01redis-server
+-rw-r--r--  0644  root      root         391B 2023-03-17 05:31:13 қарапайым файл     /etc/java-21-openjdk/accessibility.properties
+-rw-r--r--  0644  root      root         7.1K 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/jaxp.properties
+-rw-r--r--  0644  root      root          54B 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/jvm-amd64.cfg
+-rw-r--r--  0644  root      root         2.7K 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/logging.properties
+-rw-r--r--  0644  root      root         7.3K 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/net.properties
+-rw-r--r--  0644  root      root         3.7K 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/psfont.properties.ja
+-rw-r--r--  0644  root      root        11.1K 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/psfontj2d.properties
+-rw-r--r--  0644  root      root         1.2K 2026-11-18 10:03:58 қарапайым файл     /etc/java-21-openjdk/sound.properties
+-rw-r--r--  0644  root      root         113B 2023-03-17 05:31:13 қарапайым файл     /etc/java-21-openjdk/swing.properties
+-rw-r--r--  0644  root      root         155B 2026-08-31 15:18:26 қарапайым файл     /etc/python3.12/sitecustomize.py
+-rw-r--r--  0644  root      root       224.1K 2021-03-13 00:41:30 қарапайым файл     /etc/timidity/timgm6mb.cfg
+-rw-r--r--  0644  root      root         1.5K 2026-09-28 13:35:32 қарапайым файл     /etc/apparmor.d/usr.lib.libreoffice.program.oosplash
+-rw-r--r--  0644  root      root         1.2K 2026-09-28 13:35:32 қарапайым файл     /etc/apparmor.d/usr.lib.libreoffice.program.senddoc
+-rw-r--r--  0644  root      root        10.5K 2026-09-28 13:35:32 қарапайым файл     /etc/apparmor.d/usr.lib.libreoffice.program.soffice.bin
+-rw-r--r--  0644  root      root         1.0K 2026-09-28 13:35:32 қарапайым файл     /etc/apparmor.d/usr.lib.libreoffice.program.xpdfimport
+-rwxr-xr-x  0755  root      root         709B 2020-10-09 13:13:51 қарапайым файл     /etc/X11/Xreset
+-rwxr-xr-x  0755  root      root         4.0K 2021-10-19 14:04:11 қарапайым файл     /etc/X11/Xsession
+-rw-r--r--  0644  root      root         265B 2020-10-09 13:13:51 қарапайым файл     /etc/X11/Xsession.options
+-rw-r--r--  0644  root      root        17.0K 2020-10-09 13:13:51 қарапайым файл     /etc/X11/rgb.txt
+-rw-r--r--  0644  root      root         270B 1980-01-02 05:00:00 қарапайым файл     /etc/apt/sources.list
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc6.d/K01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc6.d/K01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc6.d/K01redis-server
+-rw-r--r--  0644  root      root         212B 2026-11-19 23:58:01 қарапайым файл     /etc/terminfo/README
+-rw-r--r--  0644  root      root         384B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/chfn
+-rw-r--r--  0644  root      root          92B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/chpasswd
+-rw-r--r--  0644  root      root         581B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/chsh
+-rw-r--r--  0644  root      root         1.2K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/common-account
+-rw-r--r--  0644  root      root         1.2K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/common-auth
+-rw-r--r--  0644  root      root         1.6K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/common-password
+-rw-r--r--  0644  root      root         1.4K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/common-session
+-rw-r--r--  0644  root      root         1.4K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/common-session-noninteractive
+-rw-r--r--  0644  root      root         4.0K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/login
+-rw-r--r--  0644  root      root          92B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/newusers
+-rw-r--r--  0644  root      root         520B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/other
+-rw-r--r--  0644  root      root          92B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/passwd
+-rw-r--r--  0644  root      root         143B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/runuser
+-rw-r--r--  0644  root      root         138B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/runuser-l
+-rw-r--r--  0644  root      root         2.2K 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/su
+-rw-r--r--  0644  root      root         137B 2026-11-19 23:58:01 қарапайым файл     /etc/pam.d/su-l
+-rw-r--r--  0644  root      root         330B 2024-01-29 22:09:56 қарапайым файл     /etc/pam.d/sudo
+-rw-r--r--  0644  root      root         315B 2024-01-29 22:09:56 қарапайым файл     /etc/pam.d/sudo-i
+-rw-r--r--  0644  root      root           0B 2026-10-26 20:28:15 қарапайым файл     /etc/python3.13/sitecustomize.py
+-rw-r--r--  0644  root      root         220B 2026-11-19 23:58:01 қарапайым файл     /etc/skel/.bash_logout
+-rw-r--r--  0644  root      root         3.7K 2026-11-19 23:58:01 қарапайым файл     /etc/skel/.bashrc
+-rw-r--r--  0644  root      root         807B 2026-11-19 23:58:01 қарапайым файл     /etc/skel/.profile
+-rw-r--r--  0644  root      root         1.2K 2024-12-10 13:35:27 қарапайым файл     /etc/pulse/client.conf
+-rwxr-xr-x  0755  root      root         5.8K 2024-02-14 19:08:19 қарапайым файл     /etc/libpaper.d/texlive-base
+-rw-------  0600  root      root         384B 2024-01-18 14:39:49 қарапайым файл     /etc/default/cacerts
+-rw-r--r--  0644  root      root         297B 2023-12-05 20:36:45 қарапайым файл     /etc/default/dbus
+-rw-r--r--  0644  root      root         642B 2026-11-04 02:39:28 қарапайым файл     /etc/default/docker
+lrwxrwxrwx  0777  root      root          14B 2026-11-19 23:58:01 символдық сілтеме  /etc/default/locale
+-rw-r--r--  0644  root      root         271B 2024-01-09 18:42:30 қарапайым файл     /etc/default/redis-server
+-rw-r--r--  0644  root      root         1.1K 2026-11-19 23:58:01 қарапайым файл     /etc/default/useradd
+-rw-r--r--  0644  root      root         2.9K 2024-03-31 05:59:34 қарапайым файл     /etc/fonts/fonts.conf
+-rwxr-xr-x  0755  root      root         1.2K 2026-11-19 23:58:01 қарапайым файл     /etc/update-motd.d/00-header
+-rwxr-xr-x  0755  root      root         1.1K 2026-11-19 23:58:01 қарапайым файл     /etc/update-motd.d/10-help-text
+-rwxr-xr-x  0755  root      root         4.9K 2026-11-19 23:58:01 қарапайым файл     /etc/update-motd.d/50-motd-news
+-rwxr-xr-x  0755  root      root         356B 1980-01-02 05:00:00 қарапайым файл     /etc/update-motd.d/60-unminimize
+-rwxr-xr-x  0755  root      root         1.4K 2026-11-02 17:55:21 қарапайым файл     /etc/cron.daily/apt-compat
+-rwxr-xr-x  0755  root      root         123B 2026-11-19 23:58:01 қарапайым файл     /etc/cron.daily/dpkg
+lrwxrwxrwx  0777  root      root          14B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc4.d/S01dbus
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc4.d/S01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc4.d/S01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc4.d/S01redis-server
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rcS.d/S01procps
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rcS.d/S01x11-common
+-rw-r--r--  0644  root      root         706B 2023-11-09 01:35:41 қарапайым файл     /etc/PackageKit/PackageKit.conf
+-rw-r--r--  0644  root      root         1.7K 2026-04-20 17:20:57 қарапайым файл     /etc/PackageKit/Vendor.conf
+-rw-r--r--  0644  root      root           0B 2026-10-26 20:28:55 қарапайым файл     /etc/python3.11/sitecustomize.py
+lrwxrwxrwx  0777  root      root          25B 2026-11-20 03:58:11 символдық сілтеме  /etc/ssl/cert.pem
+-rw-r--r--  0644  root      root        12.0K 2026-09-16 23:47:02 қарапайым файл     /etc/ssl/openssl.cnf
+-rw-r--r--  0644  root      root         481B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-bufferbloat.conf
+-rw-r--r--  0644  root      root          77B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-console-messages.conf
+-rw-r--r--  0644  root      root         490B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-ipv6-privacy.conf
+-rw-r--r--  0644  root      root         1.2K 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-kernel-hardening.conf
+-rw-r--r--  0644  root      root         1.2K 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-magic-sysrq.conf
+-rw-r--r--  0644  root      root         164B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-map-count.conf
+-rw-r--r--  0644  root      root         158B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-network-security.conf
+-rw-r--r--  0644  root      root         1.3K 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-ptrace.conf
+-rw-r--r--  0644  root      root         506B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/10-zeropage.conf
+lrwxrwxrwx  0777  root      root          14B 2026-10-12 12:36:16 символдық сілтеме  /etc/sysctl.d/99-sysctl.conf
+-rw-r--r--  0644  root      root         798B 2026-11-19 23:58:01 қарапайым файл     /etc/sysctl.d/README.sysctl
+lrwxrwxrwx  0777  root      root          14B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc5.d/S01dbus
+lrwxrwxrwx  0777  root      root          16B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc5.d/S01docker
+lrwxrwxrwx  0777  root      root          20B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc5.d/S01postgresql
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/rc5.d/S01redis-server
+-rw-r--r--  0644  root      root          39B 2026-02-05 06:58:28 қарапайым файл     /etc/gdb/gdbinit
+-rw-r--r--  0644  root      root         120B 2026-11-19 23:58:01 қарапайым файл     /etc/logrotate.d/alternatives
+-rw-r--r--  0644  root      root         173B 2026-11-02 17:55:21 қарапайым файл     /etc/logrotate.d/apt
+-rw-r--r--  0644  root      root         112B 2026-11-19 23:58:01 қарапайым файл     /etc/logrotate.d/dpkg
+-rw-r--r--  0644  root      root         173B 2023-07-31 13:06:12 қарапайым файл     /etc/logrotate.d/postgresql-common
+-rw-r--r--  0644  root      root         146B 2024-01-09 18:42:30 қарапайым файл     /etc/logrotate.d/redis-server
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ABORT.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_AGGREGATE.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_COLLATION.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_CONVERSION.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_DATABASE.7.gz
+lrwxrwxrwx  0777  root      root          63B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_DEFAULT_PRIVILEGES.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_DOMAIN.7.gz
+lrwxrwxrwx  0777  root      root          58B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_EVENT_TRIGGER.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_EXTENSION.7.gz
+lrwxrwxrwx  0777  root      root          65B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_FOREIGN_DATA_WRAPPER.7.gz
+lrwxrwxrwx  0777  root      root          58B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_FOREIGN_TABLE.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_FUNCTION.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_GROUP.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_INDEX.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_LANGUAGE.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_LARGE_OBJECT.7.gz
+lrwxrwxrwx  0777  root      root          62B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_MATERIALIZED_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_OPERATOR.7.gz
+lrwxrwxrwx  0777  root      root          59B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_OPERATOR_CLASS.7.gz
+lrwxrwxrwx  0777  root      root          60B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_OPERATOR_FAMILY.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_POLICY.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_PROCEDURE.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_PUBLICATION.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_ROLE.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_ROUTINE.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_RULE.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_SCHEMA.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_SEQUENCE.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_SERVER.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_STATISTICS.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_SUBSCRIPTION.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_SYSTEM.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TABLE.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TABLESPACE.7.gz
+lrwxrwxrwx  0777  root      root          70B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TEXT_SEARCH_CONFIGURATION.7.gz
+lrwxrwxrwx  0777  root      root          67B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TEXT_SEARCH_DICTIONARY.7.gz
+lrwxrwxrwx  0777  root      root          63B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TEXT_SEARCH_PARSER.7.gz
+lrwxrwxrwx  0777  root      root          65B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TEXT_SEARCH_TEMPLATE.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TRIGGER.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_TYPE.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_USER.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_USER_MAPPING.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ALTER_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ANALYZE.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/BEGIN.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CALL.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CHECKPOINT.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CLOSE.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CLUSTER.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/COMMENT.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/COMMIT.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/COMMIT_PREPARED.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/COPY.7.gz
+lrwxrwxrwx  0777  root      root          59B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_ACCESS_METHOD.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_AGGREGATE.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_CAST.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_COLLATION.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_CONVERSION.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_DATABASE.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_DOMAIN.7.gz
+lrwxrwxrwx  0777  root      root          59B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_EVENT_TRIGGER.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_EXTENSION.7.gz
+lrwxrwxrwx  0777  root      root          66B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_FOREIGN_DATA_WRAPPER.7.gz
+lrwxrwxrwx  0777  root      root          59B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_FOREIGN_TABLE.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_FUNCTION.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_GROUP.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_INDEX.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_LANGUAGE.7.gz
+lrwxrwxrwx  0777  root      root          63B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_MATERIALIZED_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_OPERATOR.7.gz
+lrwxrwxrwx  0777  root      root          60B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_OPERATOR_CLASS.7.gz
+lrwxrwxrwx  0777  root      root          61B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_OPERATOR_FAMILY.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_POLICY.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_PROCEDURE.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_PUBLICATION.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_ROLE.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_RULE.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_SCHEMA.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_SEQUENCE.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_SERVER.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_STATISTICS.7.gz
+lrwxrwxrwx  0777  root      root          58B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_SUBSCRIPTION.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TABLE.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TABLESPACE.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TABLE_AS.7.gz
+lrwxrwxrwx  0777  root      root          71B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TEXT_SEARCH_CONFIGURATION.7.gz
+lrwxrwxrwx  0777  root      root          68B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TEXT_SEARCH_DICTIONARY.7.gz
+lrwxrwxrwx  0777  root      root          64B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TEXT_SEARCH_PARSER.7.gz
+lrwxrwxrwx  0777  root      root          66B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TEXT_SEARCH_TEMPLATE.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TRANSFORM.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TRIGGER.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_TYPE.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_USER.7.gz
+lrwxrwxrwx  0777  root      root          58B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_USER_MAPPING.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/CREATE_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DEALLOCATE.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DECLARE.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DELETE.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DISCARD.7.gz
+lrwxrwxrwx  0777  root      root          41B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DO.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_ACCESS_METHOD.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_AGGREGATE.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_CAST.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_COLLATION.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_CONVERSION.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_DATABASE.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_DOMAIN.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_EVENT_TRIGGER.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_EXTENSION.7.gz
+lrwxrwxrwx  0777  root      root          64B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_FOREIGN_DATA_WRAPPER.7.gz
+lrwxrwxrwx  0777  root      root          57B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_FOREIGN_TABLE.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_FUNCTION.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_GROUP.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_INDEX.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_LANGUAGE.7.gz
+lrwxrwxrwx  0777  root      root          61B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_MATERIALIZED_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_OPERATOR.7.gz
+lrwxrwxrwx  0777  root      root          58B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_OPERATOR_CLASS.7.gz
+lrwxrwxrwx  0777  root      root          59B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_OPERATOR_FAMILY.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_OWNED.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_POLICY.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_PROCEDURE.7.gz
+lrwxrwxrwx  0777  root      root          55B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_PUBLICATION.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_ROLE.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_ROUTINE.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_RULE.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_SCHEMA.7.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_SEQUENCE.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_SERVER.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_STATISTICS.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_SUBSCRIPTION.7.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TABLE.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TABLESPACE.7.gz
+lrwxrwxrwx  0777  root      root          69B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TEXT_SEARCH_CONFIGURATION.7.gz
+lrwxrwxrwx  0777  root      root          66B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TEXT_SEARCH_DICTIONARY.7.gz
+lrwxrwxrwx  0777  root      root          62B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TEXT_SEARCH_PARSER.7.gz
+lrwxrwxrwx  0777  root      root          64B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TEXT_SEARCH_TEMPLATE.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TRANSFORM.7.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TRIGGER.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_TYPE.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_USER.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_USER_MAPPING.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/DROP_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          42B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/END.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/EXECUTE.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/EXPLAIN.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/FETCH.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/GRANT.7.gz
+lrwxrwxrwx  0777  root      root          60B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/IMPORT_FOREIGN_SCHEMA.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/INSERT.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/LISTEN.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/LOAD.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/LOCK.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/MERGE.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/MOVE.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/NOTIFY.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/PREPARE.7.gz
+lrwxrwxrwx  0777  root      root          58B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/PREPARE_TRANSACTION.7.gz
+-rw-r--r--  0644  root      root         100B 2026-11-19 23:58:01 қарапайым файл     /etc/alternatives/README
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/REASSIGN_OWNED.7.gz
+lrwxrwxrwx  0777  root      root          64B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/REFRESH_MATERIALIZED_VIEW.7.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/REINDEX.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/RELEASE_SAVEPOINT.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/RESET.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/REVOKE.7.gz
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ROLLBACK.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ROLLBACK_PREPARED.7.gz
+lrwxrwxrwx  0777  root      root          60B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/ROLLBACK_TO_SAVEPOINT.7.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SAVEPOINT.7.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SECURITY_LABEL.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SELECT.7.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SELECT_INTO.7.gz
+lrwxrwxrwx  0777  root      root          42B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SET.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SET_CONSTRAINTS.7.gz
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SET_ROLE.7.gz
+lrwxrwxrwx  0777  root      root          64B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SET_SESSION_AUTHORIZATION.7.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SET_TRANSACTION.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/SHOW.7.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/START_TRANSACTION.7.gz
+lrwxrwxrwx  0777  root      root          44B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/TABLE.7.gz
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/TRUNCATE.7.gz
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/UNLISTEN.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/UPDATE.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/VACUUM.7.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/VALUES.7.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/WITH.7.gz
+lrwxrwxrwx  0777  root      root          21B 2024-02-01 23:46:14 символдық сілтеме  /etc/alternatives/aclocal
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/animate
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/animate-im6
+lrwxrwxrwx  0777  root      root          23B 2024-04-08 20:59:59 символдық сілтеме  /etc/alternatives/arptables
+lrwxrwxrwx  0777  root      root          31B 2024-04-08 20:59:59 символдық сілтеме  /etc/alternatives/arptables-restore
+lrwxrwxrwx  0777  root      root          28B 2024-04-08 20:59:59 символдық сілтеме  /etc/alternatives/arptables-save
+lrwxrwxrwx  0777  root      root          22B 2024-02-01 23:46:14 символдық сілтеме  /etc/alternatives/automake
+lrwxrwxrwx  0777  root      root          13B 2024-04-08 21:12:02 символдық сілтеме  /etc/alternatives/awk
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 13:27:34 символдық сілтеме  /etc/alternatives/bibtex
+lrwxrwxrwx  0777  root      root          12B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/c++
+lrwxrwxrwx  0777  root      root          16B 2020-11-17 23:53:07 символдық сілтеме  /etc/alternatives/c89
+lrwxrwxrwx  0777  root      root          16B 2020-11-17 23:53:07 символдық сілтеме  /etc/alternatives/c99
+lrwxrwxrwx  0777  root      root          12B 2024-01-31 18:09:40 символдық сілтеме  /etc/alternatives/cc
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/clusterdb.1.gz
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/compare
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/compare-im6
+lrwxrwxrwx  0777  root      root          26B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/composite
+lrwxrwxrwx  0777  root      root          26B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/composite-im6
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/conjure
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/conjure-im6
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/convert
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/convert-im6
+lrwxrwxrwx  0777  root      root          12B 2024-01-31 18:09:40 символдық сілтеме  /etc/alternatives/cpp
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/createdb.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/createuser.1.gz
+lrwxrwxrwx  0777  root      root          34B 2015-06-17 19:28:08 символдық сілтеме  /etc/alternatives/default-GM.sf2
+lrwxrwxrwx  0777  root      root          34B 2015-06-17 19:28:08 символдық сілтеме  /etc/alternatives/default-GM.sf3
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/display
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/display-im6
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/dropdb.1.gz
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/dropuser.1.gz
+lrwxrwxrwx  0777  root      root          22B 2024-04-08 20:59:59 символдық сілтеме  /etc/alternatives/ebtables
+lrwxrwxrwx  0777  root      root          30B 2024-04-08 20:59:59 символдық сілтеме  /etc/alternatives/ebtables-restore
+lrwxrwxrwx  0777  root      root          27B 2024-04-08 20:59:59 символдық сілтеме  /etc/alternatives/ebtables-save
+lrwxrwxrwx  0777  root      root           9B 2026-06-04 03:50:15 символдық сілтеме  /etc/alternatives/editor
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/ex
+lrwxrwxrwx  0777  root      root          49B 2011-04-12 14:54:26 символдық сілтеме  /etc/alternatives/fonts-japanese-gothic.ttf
+lrwxrwxrwx  0777  root      root          15B 2025-12-19 01:59:51 символдық сілтеме  /etc/alternatives/g++
+lrwxrwxrwx  0777  root      root          15B 2025-12-19 01:59:51 символдық сілтеме  /etc/alternatives/gcc
+lrwxrwxrwx  0777  root      root          25B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/identify
+lrwxrwxrwx  0777  root      root          25B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/identify-im6
+lrwxrwxrwx  0777  root      root          23B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/import
+lrwxrwxrwx  0777  root      root          23B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/import-im6
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/initdb.1.gz
+lrwxrwxrwx  0777  root      root          23B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/ip6tables
+lrwxrwxrwx  0777  root      root          31B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/ip6tables-restore
+lrwxrwxrwx  0777  root      root          28B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/ip6tables-save
+lrwxrwxrwx  0777  root      root          22B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/iptables
+lrwxrwxrwx  0777  root      root          30B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/iptables-restore
+lrwxrwxrwx  0777  root      root          27B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/iptables-save
+lrwxrwxrwx  0777  root      root          42B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jar
+lrwxrwxrwx  0777  root      root          52B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jar.1.gz
+lrwxrwxrwx  0777  root      root          48B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jarsigner
+lrwxrwxrwx  0777  root      root          58B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jarsigner.1.gz
+lrwxrwxrwx  0777  root      root          43B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/java
+lrwxrwxrwx  0777  root      root          53B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/java.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/javac
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/javac.1.gz
+lrwxrwxrwx  0777  root      root          46B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/javadoc
+lrwxrwxrwx  0777  root      root          56B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/javadoc.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/javap
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/javap.1.gz
+lrwxrwxrwx  0777  root      root          43B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jcmd
+lrwxrwxrwx  0777  root      root          53B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jcmd.1.gz
+lrwxrwxrwx  0777  root      root          47B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jconsole
+lrwxrwxrwx  0777  root      root          57B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jconsole.1.gz
+lrwxrwxrwx  0777  root      root          42B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jdb
+lrwxrwxrwx  0777  root      root          52B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jdb.1.gz
+lrwxrwxrwx  0777  root      root          48B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jdeprscan
+lrwxrwxrwx  0777  root      root          58B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jdeprscan.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jdeps
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jdeps.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jexec
+lrwxrwxrwx  0777  root      root          49B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jexec-binfmt
+lrwxrwxrwx  0777  root      root          42B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jfr
+lrwxrwxrwx  0777  root      root          52B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jfr.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jhsdb
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jhsdb.1.gz
+lrwxrwxrwx  0777  root      root          45B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jimage
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jinfo
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jinfo.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jlink
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jlink.1.gz
+lrwxrwxrwx  0777  root      root          43B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jmap
+lrwxrwxrwx  0777  root      root          53B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jmap.1.gz
+lrwxrwxrwx  0777  root      root          43B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jmod
+lrwxrwxrwx  0777  root      root          53B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jmod.1.gz
+lrwxrwxrwx  0777  root      root          47B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jpackage
+lrwxrwxrwx  0777  root      root          57B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jpackage.1.gz
+lrwxrwxrwx  0777  root      root          42B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jps
+lrwxrwxrwx  0777  root      root          52B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jps.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jrunscript
+lrwxrwxrwx  0777  root      root          59B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jrunscript.1.gz
+lrwxrwxrwx  0777  root      root          45B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jshell
+lrwxrwxrwx  0777  root      root          55B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jshell.1.gz
+lrwxrwxrwx  0777  root      root          45B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jstack
+lrwxrwxrwx  0777  root      root          55B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jstack.1.gz
+lrwxrwxrwx  0777  root      root          44B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jstat
+lrwxrwxrwx  0777  root      root          54B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jstat.1.gz
+lrwxrwxrwx  0777  root      root          45B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jstatd
+lrwxrwxrwx  0777  root      root          55B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jstatd.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jwebserver
+lrwxrwxrwx  0777  root      root          59B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/jwebserver.1.gz
+lrwxrwxrwx  0777  root      root          46B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/keytool
+lrwxrwxrwx  0777  root      root          56B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/keytool.1.gz
+lrwxrwxrwx  0777  root      root          43B 2024-08-09 07:33:22 символдық сілтеме  /etc/alternatives/libblas.so.3-x86_64-linux-gnu
+lrwxrwxrwx  0777  root      root          47B 2024-08-09 07:33:22 символдық сілтеме  /etc/alternatives/liblapack.so.3-x86_64-linux-gnu
+lrwxrwxrwx  0777  root      root          14B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzcat
+lrwxrwxrwx  0777  root      root          14B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzcmp
+lrwxrwxrwx  0777  root      root          15B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzdiff
+lrwxrwxrwx  0777  root      root          16B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzegrep
+lrwxrwxrwx  0777  root      root          16B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzfgrep
+lrwxrwxrwx  0777  root      root          15B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzgrep
+lrwxrwxrwx  0777  root      root          15B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzless
+lrwxrwxrwx  0777  root      root          11B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzma
+lrwxrwxrwx  0777  root      root          15B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/lzmore
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/mogrify
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/mogrify-im6
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/montage
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/montage-im6
+lrwxrwxrwx  0777  root      root          13B 2024-04-08 21:12:02 символдық сілтеме  /etc/alternatives/nawk
+lrwxrwxrwx  0777  root      root          15B 2024-04-08 21:14:20 символдық сілтеме  /etc/alternatives/nc
+lrwxrwxrwx  0777  root      root          15B 2024-04-08 21:14:20 символдық сілтеме  /etc/alternatives/netcat
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/oid2name.1.gz
+lrwxrwxrwx  0777  root      root          17B 2022-08-01 19:14:26 символдық сілтеме  /etc/alternatives/open
+lrwxrwxrwx  0777  root      root          13B 2026-11-19 23:58:01 символдық сілтеме  /etc/alternatives/pager
+lrwxrwxrwx  0777  root      root          25B 2023-06-29 02:18:33 символдық сілтеме  /etc/alternatives/pdftk
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_amcheck.1.gz
+lrwxrwxrwx  0777  root      root          56B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_archivecleanup.1.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_basebackup.1.gz
+lrwxrwxrwx  0777  root      root          51B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_checksums.1.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_controldata.1.gz
+lrwxrwxrwx  0777  root      root          45B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_ctl.1.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_dump.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_dumpall.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_isready.1.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_receivewal.1.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_recvlogical.1.gz
+lrwxrwxrwx  0777  root      root          50B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_resetwal.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_restore.1.gz
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_rewind.1.gz
+lrwxrwxrwx  0777  root      root          52B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_test_fsync.1.gz
+lrwxrwxrwx  0777  root      root          53B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_test_timing.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_upgrade.1.gz
+lrwxrwxrwx  0777  root      root          54B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_verifybackup.1.gz
+lrwxrwxrwx  0777  root      root          49B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pg_waldump.1.gz
+lrwxrwxrwx  0777  root      root          46B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/pgbench.1.gz
+lrwxrwxrwx  0777  root      root          16B 2026-10-19 20:16:58 символдық сілтеме  /etc/alternatives/phar
+lrwxrwxrwx  0777  root      root          21B 2026-10-19 20:16:58 символдық сілтеме  /etc/alternatives/phar.phar
+lrwxrwxrwx  0777  root      root          15B 2026-10-19 20:16:58 символдық сілтеме  /etc/alternatives/php
+lrwxrwxrwx  0777  root      root          22B 2026-10-19 20:16:58 символдық сілтеме  /etc/alternatives/php-config
+lrwxrwxrwx  0777  root      root          18B 2026-10-19 20:16:58 символдық сілтеме  /etc/alternatives/phpize
+lrwxrwxrwx  0777  root      root           9B 2026-06-04 03:50:15 символдық сілтеме  /etc/alternatives/pico
+lrwxrwxrwx  0777  root      root          24B 2024-03-31 21:59:39 символдық сілтеме  /etc/alternatives/pinentry
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/postgres.1.gz
+lrwxrwxrwx  0777  root      root          43B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/psql.1.gz
+lrwxrwxrwx  0777  root      root          19B 2026-10-26 20:28:15 символдық сілтеме  /etc/alternatives/python
+lrwxrwxrwx  0777  root      root          19B 2026-10-26 20:28:15 символдық сілтеме  /etc/alternatives/python3
+lrwxrwxrwx  0777  root      root          48B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/reindexdb.1.gz
+lrwxrwxrwx  0777  root      root          50B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/rmiregistry
+lrwxrwxrwx  0777  root      root          60B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/rmiregistry.1.gz
+lrwxrwxrwx  0777  root      root          17B 2026-07-20 19:38:13 символдық сілтеме  /etc/alternatives/rmt
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/rview
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/rvim
+lrwxrwxrwx  0777  root      root          48B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/serialver
+lrwxrwxrwx  0777  root      root          58B 2026-11-18 10:03:58 символдық сілтеме  /etc/alternatives/serialver.1.gz
+lrwxrwxrwx  0777  root      root          23B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/stream
+lrwxrwxrwx  0777  root      root          23B 2024-03-31 06:25:01 символдық сілтеме  /etc/alternatives/stream-im6
+lrwxrwxrwx  0777  root      root          13B 2026-10-09 20:54:11 символдық сілтеме  /etc/alternatives/unlzma
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/vacuumdb.1.gz
+lrwxrwxrwx  0777  root      root          47B 2026-08-14 00:12:43 символдық сілтеме  /etc/alternatives/vacuumlo.1.gz
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/vi
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/view
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/vim
+lrwxrwxrwx  0777  root      root          18B 2026-08-25 03:13:04 символдық сілтеме  /etc/alternatives/vimdiff
+lrwxrwxrwx  0777  root      root          26B 2024-03-31 13:47:33 символдық сілтеме  /etc/alternatives/which
+lrwxrwxrwx  0777  root      root          37B 2024-03-19 00:04:10 символдық сілтеме  /etc/alternatives/x-cursor-theme
+lrwxrwxrwx  0777  root      root          17B 2024-03-31 13:27:34 символдық сілтеме  /etc/alternatives/xdvi.bin
+lrwxrwxrwx  0777  root      root          19B 2026-09-16 18:14:58 символдық сілтеме  /etc/alternatives/yacc
+-rw-r--r--  0644  root      root         899B 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/coder.xml
+-rw-r--r--  0644  root      root         1.4K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/colors.xml
+-rw-r--r--  0644  root      root        12.9K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/delegates.xml
+-rw-r--r--  0644  root      root         1.6K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/log.xml
+-rw-r--r--  0644  root      root         888B 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/magic.xml
+-rw-r--r--  0644  root      root       131.5K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/mime.xml
+-rw-r--r--  0644  root      root         7.7K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/policy-debian.xml
+-rw-r--r--  0644  root      root         5.4K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/policy-limited.xml
+-rw-r--r--  0644  root      root         7.5K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/policy-open.xml
+-rw-r--r--  0644  root      root         5.7K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/policy-secure.xml
+-rw-r--r--  0644  root      root         5.6K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/policy-websafe.xml
+-rw-r--r--  0644  root      root         7.7K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/policy.xml
+-rw-r--r--  0644  root      root         2.3K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/quantization-table.xml
+-rw-r--r--  0644  root      root        11.2K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/thresholds.xml
+-rw-r--r--  0644  root      root        28.5K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/type-apple.xml
+-rw-r--r--  0644  root      root         8.3K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/type-dejavu.xml
+-rw-r--r--  0644  root      root         9.3K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/type-ghostscript.xml
+-rw-r--r--  0644  root      root        10.2K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/type-urw-base35.xml
+-rw-r--r--  0644  root      root        13.4K 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/type-windows.xml
+-rw-r--r--  0644  root      root         651B 2024-03-31 06:25:01 қарапайым файл     /etc/ImageMagick-6/type.xml
+-rw-r--r--  0644  root      root         4.5K 2026-11-19 23:58:01 қарапайым файл     /etc/security/access.conf
+-rw-r--r--  0644  root      root         2.2K 2026-11-19 23:58:01 қарапайым файл     /etc/security/faillock.conf
+-rw-r--r--  0644  root      root         3.5K 2026-11-19 23:58:01 қарапайым файл     /etc/security/group.conf
+-rw-r--r--  0644  root      root         2.7K 2026-11-19 23:58:01 қарапайым файл     /etc/security/limits.conf
+-rw-r--r--  0644  root      root         1.6K 2026-11-19 23:58:01 қарапайым файл     /etc/security/namespace.conf
+-rwxr-xr-x  0755  root      root         1.9K 2026-11-19 23:58:01 қарапайым файл     /etc/security/namespace.init
+-rw-------  0600  root      root           0B 2026-11-19 23:58:01 қарапайым файл     /etc/security/opasswd
+-rw-r--r--  0644  root      root         2.9K 2026-11-19 23:58:01 қарапайым файл     /etc/security/pam_env.conf
+-rw-r--r--  0644  root      root         517B 2026-11-19 23:58:01 қарапайым файл     /etc/security/pwhistory.conf
+-rw-r--r--  0644  root      root         418B 2026-11-19 23:58:01 қарапайым файл     /etc/security/sepermit.conf
+-rw-r--r--  0644  root      root         2.1K 2026-11-19 23:58:01 қарапайым файл     /etc/security/time.conf
+-rw-r--r--  0644  root      root           0B 2024-03-31 07:31:19 қарапайым файл     /etc/sensors.d/.placeholder
+-rw-r--r--  0644  root      root         343B 1980-01-02 05:00:00 қарапайым файл     /etc/nix/nix.conf
+-rw-r--r--  0644  root      root         178B 1980-01-02 05:00:00 қарапайым файл     /etc/nix/nix.custom.conf
+-rw-r--r--  0644  root      root        25.4K 2024-04-18 22:49:02 қарапайым файл     /etc/openal/alsoft.conf
+
+Барлығы: 735 объект, файлдар көлемі 1.1M
+  каталог: 86
+  қарапайым файл: 247
+  символдық сілтеме: 402

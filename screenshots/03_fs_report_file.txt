@@ -1,0 +1,22 @@
+# 8-апта: сақталған есеп файлы | 2026-11-26 19:36:58 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:36:58 +05 2026
+root@vm:~/sysnet-admin# ls -l reports/
+total 148
+-rw-r--r-- 1 root root 32864 Nov 26 19:36 fs_dev.json
+-rw-r--r-- 1 root root 93123 Nov 26 19:36 fs_etc.txt
+-rw-r--r-- 1 root root  1347 Nov 26 19:35 io_bench.json
+-rw-r--r-- 1 root root   710 Nov 26 19:35 monitor.csv
+-rw-r--r-- 1 root root  1463 Nov 26 19:35 monitor.json
+-rw-r--r-- 1 root root  2458 Nov 26 19:35 security_audit.json
+-rw-r--r-- 1 root root  1180 Nov 26 19:35 snapshot.json
+root@vm:~/sysnet-admin# tail -n 8 reports/fs_etc.txt
+-rw-r--r--  0644  root      root         343B 1980-01-02 05:00:00 қарапайым файл     /etc/nix/nix.conf
+-rw-r--r--  0644  root      root         178B 1980-01-02 05:00:00 қарапайым файл     /etc/nix/nix.custom.conf
+-rw-r--r--  0644  root      root        25.4K 2024-04-18 22:49:02 қарапайым файл     /etc/openal/alsoft.conf
+
+Барлығы: 735 объект, файлдар көлемі 1.1M
+  каталог: 86
+  қарапайым файл: 247
+  символдық сілтеме: 402
+root@vm:~/sysnet-admin# █

@@ -1,0 +1,27 @@
+# 8-апта: файл түрлері (құрылғы, сілтеме, FIFO) | 2026-11-26 19:36:58 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:36:58 +05 2026
+root@vm:~/sysnet-admin# mkdir -p /tmp/demo && cd /tmp/demo && touch file.txt && ln -sf file.txt link && (mkfifo pipe 2>/dev/null; true) && chmod 640 file.txt && cd - >/dev/null
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py fs scan /tmp/demo --show 10
+ҚҰҚЫҚ       OCT   ИЕСІ      ТОБЫ        ӨЛШЕМ ӨЗГЕРТІЛДІ          ТҮРІ               ЖОЛ
+drwxr-xr-x  0755  root      root         4.0K 2026-11-26 19:36:58 каталог            /tmp/demo
+-rw-r-----  0640  root      root           0B 2026-11-26 19:36:58 қарапайым файл     /tmp/demo/file.txt
+lrwxrwxrwx  0777  root      root           8B 2026-11-26 19:36:58 символдық сілтеме  /tmp/demo/link
+prw-r--r--  0644  root      root           0B 2026-11-26 19:35:14 FIFO (атаулы арна) /tmp/demo/pipe
+
+Барлығы: 4 объект; файлдар көлемі: 0B; түрлері: {'каталог': 1, 'қарапайым файл': 1, 'символдық сілтеме': 1, 'FIFO (атаулы арна)': 1}
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py fs scan /dev --depth 0 --show 8 --format json --out reports/fs_dev.json
+ҚҰҚЫҚ       OCT   ИЕСІ      ТОБЫ        ӨЛШЕМ ӨЗГЕРТІЛДІ          ТҮРІ               ЖОЛ
+drwxr-xr-x  0755  root      root         2.2K 2026-11-26 19:21:48 каталог            /dev
+crw-r--r--  0644  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/autofs
+crw-------  0600  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/btrfs-control
+crw-------  0600  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/console
+crw-------  0600  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/cpu_dma_latency
+crw-rw-rw-  0666  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/full
+crw-------  0600  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/fuse
+crw-------  0600  root      root           0B 2026-11-26 19:09:46 символдық құрылғы  /dev/hwrng
+... (тағы 100 жазба есепте)
+
+Барлығы: 108 объект; файлдар көлемі: 0B; түрлері: {'каталог': 1, 'символдық құрылғы': 89, 'блоктық құрылғы': 15, 'символдық сілтеме': 3}
+Есеп сақталды: /home/claude/sysnet-admin/reports/fs_dev.json
+root@vm:~/sysnet-admin# █

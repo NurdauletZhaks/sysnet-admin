@@ -1,0 +1,24 @@
+# 8-апта: каталогты рекурсивті қарау | 2026-11-26 19:36:57 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:36:57 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py fs scan /etc --depth 1 --show 14 --out reports/fs_etc.txt
+ҚҰҚЫҚ       OCT   ИЕСІ      ТОБЫ        ӨЛШЕМ ӨЗГЕРТІЛДІ          ТҮРІ               ЖОЛ
+drwxr-xr-x  0755  root      root         4.0K 2026-11-26 19:22:00 каталог            /etc
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/.java
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/ImageMagick-6
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/PackageKit
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/X11
+drwxr-xr-x  0755  root      root        12.0K 2026-11-20 03:49:11 каталог            /etc/alternatives
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/apparmor.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-20 03:39:10 каталог            /etc/apt
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/bash_completion.d
+drwxr-xr-x  0755  root      root         4.0K 2026-10-12 12:36:16 каталог            /etc/binfmt.d
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/ca-certificates
+drwxr-xr-x  0755  root      root         4.0K 1980-01-02 05:00:00 каталог            /etc/chromium
+drwxr-xr-x  0755  root      root         4.0K 2026-11-19 23:58:01 каталог            /etc/containerd
+drwx------  0700  root      root         4.0K 2026-10-12 12:36:16 каталог            /etc/credstore
+... (тағы 721 жазба есепте)
+
+Барлығы: 735 объект; файлдар көлемі: 1.1M; түрлері: {'каталог': 86, 'қарапайым файл': 247, 'символдық сілтеме': 402}
+Есеп сақталды: /home/claude/sysnet-admin/reports/fs_etc.txt
+root@vm:~/sysnet-admin# █

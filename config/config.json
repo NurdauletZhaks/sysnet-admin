@@ -1,0 +1,38 @@
+{
+  "log_file": "logs/admin.log",
+  "reports_dir": "reports",
+
+  "monitor": {
+    "interval_sec": 1.0,
+    "samples": 5,
+    "thresholds": {
+      "cpu_percent": 80.0,
+      "mem_percent": 85.0,
+      "disk_percent": 90.0
+    },
+    "disk_path": "/"
+  },
+
+  "server": {
+    "host": "127.0.0.1",
+    "port": 5050,
+    "max_clients": 16,
+    "client_timeout_sec": 30,
+    "token_env": "SYSNET_TOKEN"
+  },
+
+  "client": {
+    "connect_timeout_sec": 5,
+    "retries": 3
+  },
+
+  "ipc": {
+    "fifo_path": "/tmp/sysnet_fifo",
+    "allowed_commands": ["date", "uptime", "whoami", "hostname", "df", "id"]
+  },
+
+  "security": {
+    "scan_paths": ["/etc", "/tmp", "/home"],
+    "max_files": 20000
+  }
+}

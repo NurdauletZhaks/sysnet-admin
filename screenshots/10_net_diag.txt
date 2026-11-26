@@ -1,0 +1,39 @@
+# 13-апта: TCP/IP диагностикасы және OSI | 2026-11-26 19:37:17 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:17 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py net server --port 5050 --duration 4 > /dev/null 2>&1 &
+root@vm:~/sysnet-admin# sleep 1.5
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py net diag --check 127.0.0.1:5050 127.0.0.1:22
+Хост атауы: vm
+
+ИНТЕРФЕЙС  IPv4             МАСКА            ЖЕЛІ               MAC                        RX         TX
+lo         127.0.0.1        255.0.0.0        127.0.0.0/8        00:00:00:00:00:00     5621752    5621752
+ifb0       None             None             None               2e:41:a0:a4:c0:cc           0          0
+ifb1       None             None             None               fe:8e:5a:5c:ae:60           0          0
+eth0       192.0.2.2        255.255.255.0    192.0.2.0/24       02:fc:00:00:00:01     1580162    1581825
+
+Әдепкі шлюз: 192.0.2.1 (eth0)
+DNS: 8.8.8.8, 8.8.4.4
+
+Тыңдалып тұрған TCP порттары (LISTEN):
+  tcp   0.0.0.0:2024                 uid=0
+  tcp   127.0.0.1:5050               uid=0
+  tcp   127.0.0.1:28471              uid=0
+  tcp   127.0.0.1:35957              uid=0
+  tcp   127.0.0.1:41925              uid=0
+
+Порттарды тексеру:
+  127.0.0.1:5050 — АШЫҚ
+  127.0.0.1:22 — жабық
+
+OSI / TCP-IP сәйкестігі:
+  OSI            TCP/IP               SysNet Admin-де
+  7 Қолданбалы   Қолданбалы           SysNet протоколы: STATUS/FILES/USERS/NET, JSON жауап
+  6 Ұсыну        Қолданбалы           UTF-8 кодтау, JSON сериализациясы
+  5 Сеанстық     Қолданбалы           AUTH, тайм-аут, QUIT — сеанс өмірі
+  4 Тасымалдау   Тасымалдау           TCP, порт 5050, socket(AF_INET, SOCK_STREAM)
+  3 Желілік      Интернет             IPv4 (127.0.0.1 / интерфейс IP), маршрут, шлюз
+  2 Арналық      Желіге қол жеткізу   Ethernet/loopback, MAC мекенжай
+  1 Физикалық    Желіге қол жеткізу   NIC / виртуалды адаптер (VM)
+root@vm:~/sysnet-admin# sleep 3
+root@vm:~/sysnet-admin# █

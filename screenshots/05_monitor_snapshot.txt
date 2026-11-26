@@ -1,0 +1,19 @@
+# 9-апта: ресурстар мониторингі (/proc) | 2026-11-26 19:36:58 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:36:58 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py monitor snapshot --out reports/snapshot.json
+Уақыт: 2026-11-26 19:36:58
+CPU: 0.0%   Load avg: (0.13, 0.06, 0.01)
+Жад: 409/8023 MB (5.1%), Page Cache: 214 MB
+Диск /: 12.04/251.97 GB (28.6%)
+Процестер саны: 67
+Жадты көп қолданатын процестер:
+     PID АТАУЫ              КҮЙІ   АҒЫН  RSS MB   CPU с
+     203 claude             S         8   198.3    6.06
+     100 environment-man    S         8    32.8    0.09
+     833 python3            S         1    29.5     0.2
+      89 rclone-filestor    S        11    27.7    0.19
+     847 python3            R         1    15.9    0.04
+Шектен асу: жоқ
+JSON сақталды: /home/claude/sysnet-admin/reports/snapshot.json
+root@vm:~/sysnet-admin# █

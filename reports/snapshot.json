@@ -1,0 +1,71 @@
+{
+  "time": "2026-11-26 19:36:58",
+  "cpu_percent": 0.0,
+  "mem": {
+    "total_mb": 8023,
+    "used_mb": 409,
+    "available_mb": 7614,
+    "cached_mb": 214,
+    "percent": 5.1
+  },
+  "disk": {
+    "path": "/",
+    "total_gb": 251.97,
+    "used_gb": 12.04,
+    "free_gb": 30.01,
+    "percent": 28.6
+  },
+  "load": [
+    0.13,
+    0.06,
+    0.01
+  ],
+  "proc_count": 67,
+  "top": [
+    {
+      "pid": 203,
+      "name": "claude",
+      "state": "S",
+      "threads": 8,
+      "rss_mb": 198.3,
+      "cpu_sec": 6.06,
+      "uid": 0
+    },
+    {
+      "pid": 100,
+      "name": "environment-man",
+      "state": "S",
+      "threads": 8,
+      "rss_mb": 32.8,
+      "cpu_sec": 0.09,
+      "uid": 0
+    },
+    {
+      "pid": 833,
+      "name": "python3",
+      "state": "S",
+      "threads": 1,
+      "rss_mb": 29.5,
+      "cpu_sec": 0.2,
+      "uid": 0
+    },
+    {
+      "pid": 89,
+      "name": "rclone-filestor",
+      "state": "S",
+      "threads": 11,
+      "rss_mb": 27.7,
+      "cpu_sec": 0.19,
+      "uid": 0
+    },
+    {
+      "pid": 847,
+      "name": "python3",
+      "state": "R",
+      "threads": 1,
+      "rss_mb": 15.9,
+      "cpu_sec": 0.04,
+      "uid": 0
+    }
+  ]
+}

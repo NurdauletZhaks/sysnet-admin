@@ -1,0 +1,56 @@
+{
+  "total_bytes": 4194304,
+  "block": 64,
+  "writes": 65536,
+  "write": [
+    {
+      "mode": "unbuffered os.write",
+      "best_sec": 0.02740695699992557,
+      "avg_sec": 0.027684963333323747,
+      "speedup_vs_unbuffered": 1.0,
+      "syscalls_approx": 65536
+    },
+    {
+      "mode": "unbuffered open(buffering=0)",
+      "best_sec": 0.029023149999943598,
+      "avg_sec": 0.029612476333265175,
+      "speedup_vs_unbuffered": 0.9,
+      "syscalls_approx": 65536
+    },
+    {
+      "mode": "buffered open() default",
+      "best_sec": 0.008671671999991304,
+      "avg_sec": 0.009226695000014237,
+      "speedup_vs_unbuffered": 3.2,
+      "syscalls_approx": null
+    },
+    {
+      "mode": "buffered 1 MiB",
+      "best_sec": 0.006715162999967106,
+      "avg_sec": 0.007784567999957896,
+      "speedup_vs_unbuffered": 4.1,
+      "syscalls_approx": null
+    },
+    {
+      "mode": "buffered + fsync",
+      "best_sec": 0.017159429000003,
+      "avg_sec": 0.01748051066666297,
+      "speedup_vs_unbuffered": 1.6,
+      "syscalls_approx": null
+    }
+  ],
+  "read": [
+    {
+      "mode": "read() бүкіл файл",
+      "sec": 0.0011722079999572088
+    },
+    {
+      "mode": "read(64) блоктар",
+      "sec": 0.02189875299995947
+    },
+    {
+      "mode": "read(64 KiB) блоктар",
+      "sec": 0.0005903210000042236
+    }
+  ]
+}

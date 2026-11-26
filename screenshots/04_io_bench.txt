@@ -1,0 +1,19 @@
+# 9-апта: буферленген / буферленбеген енгізу-шығару | 2026-11-26 19:36:58 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:36:58 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py io bench --size 4 --block 64
+Дерек көлемі: 4096 KiB, блок: 64 B, жазу операциялары: 65536
+РЕЖИМ                             ЕҢ ЖАҚСЫ, с  ОРТАША, с  ЖЫЛДАМДЫҚ
+unbuffered os.write                    0.0274     0.0277       1.0x
+unbuffered open(buffering=0)           0.0290     0.0296       0.9x
+buffered open() default                0.0087     0.0092       3.2x
+buffered 1 MiB                         0.0067     0.0078       4.1x
+buffered + fsync                       0.0172     0.0175       1.6x
+
+ОҚУ (Page Cache жылытылған):
+  read() бүкіл файл            0.0012 с
+  read(64) блоктар             0.0219 с
+  read(64 KiB) блоктар         0.0006 с
+
+Нәтиже сақталды: /home/claude/sysnet-admin/reports/io_bench.json
+root@vm:~/sysnet-admin# █

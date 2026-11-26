@@ -1,0 +1,19 @@
+# 10-апта: ағындар, Lock, жарыс жағдайы | 2026-11-26 19:37:03 +05
+root@vm:~/sysnet-admin# date
+Thu Nov 26 19:37:03 +05 2026
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py monitor threads --samples 3
+4 ағын, 12 жазба, 3.6 с
+Соңғы мәндер: {'disk_percent': 28.6, 'load1': 0.13, 'mem_percent': 5.1, 'cpu_percent': 0.0}
+Шектен асу: жоқ
+CSV: /home/claude/sysnet-admin/reports/monitor.csv
+root@vm:~/sysnet-admin# head -n 6 reports/monitor.csv
+time,thread,metric,value
+2026-11-26 19:36:59,collector-disk_percent,disk_percent,28.6
+2026-11-26 19:36:59,collector-load1,load1,0.13
+2026-11-26 19:36:59,collector-mem_percent,mem_percent,5.1
+2026-11-26 19:36:59,collector-cpu_percent,cpu_percent,0.0
+2026-11-26 19:37:00,collector-disk_percent,disk_percent,28.6
+root@vm:~/sysnet-admin# python3 src/sysnet_admin.py monitor race
+Lock-сыз : нәтиже=  208000  күтілген=1600000  жоғалған=1392000  уақыт=0.149 с
+Lock-пен : нәтиже= 1600000  күтілген=1600000  жоғалған=      0  уақыт=0.628 с
+root@vm:~/sysnet-admin# █

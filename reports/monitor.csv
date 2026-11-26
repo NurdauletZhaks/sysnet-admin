@@ -1,0 +1,13 @@
+time,thread,metric,value
+2026-11-26 19:36:59,collector-disk_percent,disk_percent,28.6
+2026-11-26 19:36:59,collector-load1,load1,0.13
+2026-11-26 19:36:59,collector-mem_percent,mem_percent,5.1
+2026-11-26 19:36:59,collector-cpu_percent,cpu_percent,0.0
+2026-11-26 19:37:00,collector-disk_percent,disk_percent,28.6
+2026-11-26 19:37:00,collector-load1,load1,0.13
+2026-11-26 19:37:00,collector-mem_percent,mem_percent,5.1
+2026-11-26 19:37:00,collector-cpu_percent,cpu_percent,0.0
+2026-11-26 19:37:01,collector-disk_percent,disk_percent,28.6
+2026-11-26 19:37:01,collector-load1,load1,0.13
+2026-11-26 19:37:01,collector-mem_percent,mem_percent,5.1
+2026-11-26 19:37:01,collector-cpu_percent,cpu_percent,0.0
